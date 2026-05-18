@@ -8,6 +8,8 @@
 - [[Combat System|Combat System]]
 - [[Equipment & Upgrades|Equipment & Upgrades]]
 - [[Companions & Partners|Companions and Partners]]
+- [[Consume System|Consume]]
+- [[Paradise System|Paradise]]
 - [[Inventory|Inventory]]
 
 ## Endgame
@@ -15,12 +17,11 @@
 - [[Codex|Codex]]
 - [[Uber Bosses|Uber Bosses]]
 
-## Other Systems
+## Skills
 - [[Settlement|Settlement]]
-- [[Delve|Delve]]
+- [[Gathering|Gathering]]
 - [[Alchemy|Alchemy]]
 - [[Slayer Tasks|Slayer]]
-- [[Consume System|Consume]]
 - [[Maw|Maw]]
 
 ## Reference
