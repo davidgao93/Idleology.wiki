@@ -14,7 +14,6 @@
 - [[Ascent|Ascent]]
 - [[Codex|Codex]]
 - [[Uber Bosses|Uber Bosses]]
-- [[Maw|Maw]]
 
 ## Other Systems
 - [[Settlement|Settlement]]
@@ -22,6 +21,7 @@
 - [[Alchemy|Alchemy]]
 - [[Slayer Tasks|Slayer]]
 - [[Consume System|Consume]]
+- [[Maw|Maw]]
 
 ## Reference
 - [[Modifiers|Modifiers]]
