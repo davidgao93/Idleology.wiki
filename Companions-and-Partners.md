@@ -61,7 +61,7 @@ Partners have two categories of skills:
 | **Combat**    | 10        | Effects during fights                | 4★ = 1, 5★ = 2, 6★ = 3 |
 | **Dispatch**  | 5         | Improves dispatch task rewards       | 4★ = 1, 5★ = 2, 6★ = 3 |
 
-You can upgrade skills using **Partner Shards** and reroll them using specific runes.
+You can upgrade and reroll skills using the appropriate **Partner Shards**.
 
 ### Dispatch System
 
@@ -69,7 +69,7 @@ Partners can be sent on **timed dispatch tasks**. There are three types:
 
 - **Combat Dispatch** — Earn gold, runes, boss keys, and special items.
 - **Gathering Dispatch** — Automatically gather mining, fishing, and woodcutting materials.
-- **Boss Dispatch** — Earn rare boss sigils (used for powerful upgrades).
+- **Boss Dispatch** — Earn rare boss sigils (used for uber encounters).
 
 Dispatch rewards accumulate over time (up to ~48 hours, extendable with certain signature skills). You can claim them whenever you want.
 
