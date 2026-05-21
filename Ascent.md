@@ -70,15 +70,8 @@ You can view your current bonuses and the next Pinnacle floor in the Ascent lobb
 - Bring strong sustain (potions, partners, healing passives).
 - At very high floors, monster modifiers become extremely dangerous — preparation is key.
 
-## Related Systems
-
-- [[Combat System]] — Core combat mechanics used in the Ascent
-- [[Equipment and Upgrades]] — Gear that helps you climb higher
-- [[Consume System]] — Permanent Max HP from monster parts
-- [[Codex]] — The other major level 100+ progression mode
-
 ---
 
-**Climb higher. Become legend.**
+**Climb higher.**
 
 *Last updated: May 2026*
