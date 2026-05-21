@@ -87,13 +87,6 @@ A late-game tool that lets you **copy stats** from one item to another of the sa
 - Save high-level parts and strong passives — they become extremely valuable later.
 - Check `/mod_details` often to understand what different passives actually do.
 
-## Related Systems
-
-- [[Equipment and Upgrades]] — Deep dive into every upgrade type
-- [[Consume System]] — Monster parts for permanent Max HP
-- [[Essences]] — Advanced stat customization for Gloves, Boots, and Helmets
-- [[Hematurgy]] — Permanent body passives (advanced Consume feature)
-
 ---
 
 **Your inventory is your power.**
