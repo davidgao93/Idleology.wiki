@@ -2,7 +2,7 @@
 
 The **Jewel of Paradise** is a powerful endgame progression system that gives you access to unique active combat skills with devastating unleash effects.
 
-You earn **Uncut Jewels** from various high-level content (especially Uber bosses and special encounters). Cutting them lets you unlock and upgrade powerful skills.
+You earn **Uncut Jewels** from various high-level content (corrupted monsters and Uber Evelynn). Cutting them lets you unlock and upgrade powerful skills.
 
 ## Core Systems
 
@@ -52,17 +52,13 @@ A secondary currency used for rerolling passives. Obtained by dusting unwanted j
 
 ## Progression Tips
 
-- Early on, focus on unlocking a few strong skills and getting them to level 20.
-- **Mastery** passives are extremely valuable — they give effective levels beyond 20.
+- Early on, focus on unlocking a few strong skills and getting them to level 20, you level them naturally just by using them in combat.
+- **Mastery** passives are extremely valuable — some even give effective levels beyond 20.
 - Different skills synergize with different playstyles:
-  - **Wardforge + Siphon** = very tanky
-  - **Cataclysm + Onslaught** = huge burst damage
-  - **Acrimony + Draught** = poison/potion synergy
+  - **Wardforge** = ward synergy
+  - **Cataclysm** = crit synergy
+  - **Acrimony** = miss synergy
 - Passive slots are the long-term power — unlocking all 5 is a major milestone.
-
-## Combat Integration
-
-Your equipped Jewel of Paradise works **automatically** in every combat encounter. You do not need to press extra buttons — just fight normally and watch for the unleash messages in the combat log.
 
 ---
 
