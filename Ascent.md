@@ -59,7 +59,7 @@ You can view your current bonuses and the next Pinnacle floor in the Ascent lobb
 - **Pinnacle Keys** are consumed when you **begin** a run.
 - Your progress (highest floor reached) is saved permanently.
 - You can retreat at any time, but you must use another Pinnacle Key to start a new run.
-- Combat state (jewel charges, some passives) resets between floors, but many bonuses carry over.
+- Combat state (jewel charges, some passives) resets between floors.
 
 ## Tips for Climbing
 
