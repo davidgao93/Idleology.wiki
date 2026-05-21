@@ -10,6 +10,8 @@
 - [[Companions & Partners|Companions and Partners]]
 - [[Consume System|Consume]]
 - [[Paradise System|Paradise]]
+
+## Equipment
 - [[Inventory|Inventory]]
 
 ## Endgame
