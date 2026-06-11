@@ -6,8 +6,8 @@
 
 ## Core Systems
 - [[Combat System|Combat System]]
-- [[Equipment & Upgrades|Equipment & Upgrades]]
-- [[Companions & Partners|Companions and Partners]]
+- [[Equipment and Upgrades|Equipment & Upgrades]]
+- [[Companions and Partners|Companions and Partners]]
 - [[Consume System|Consume]]
 - [[Paradise System|Paradise]]
 
