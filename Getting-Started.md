@@ -27,17 +27,22 @@ Use:
 /combat
 ```
 
+Combat uses a **stamina system**:
+- You have up to **10 stamina**.
+- If you have stamina remaining, fights happen **immediately** (consuming 1 stamina).
+- When stamina hits 0, a **10-minute cooldown** applies (can be reduced by Speedster boot/soul stone passive, minimum 10 seconds).
+- Stamina regenerates over time; War Camp in your Settlement can also generate combat stamina.
 
-You can fight **every 10 minutes**. Each fight gives you XP, gold, and a chance at equipment drops.
+Each fight gives you XP, gold, and a chance at equipment drops (plus potential monster parts, essences, etc.).
 
 > [!TIP]
-> Combat is the fastest way to level up early on. Try to stay on top of your cooldown!
+> Combat is the fastest way to level up early on. Manage your stamina and use `/cooldowns` to track timers. The Speedster passive (boots or Soul Stone) is excellent QoL for frequent fighters.
 
 ## The Core Gameplay Loop
 
 Most players follow this rhythm:
 
-1. **Fight monsters** with `/combat` (every 10 minutes)
+1. **Fight monsters** with `/combat` (stamina-based or 10-min cooldown when out of stamina)
 2. **Gear up** using the equipment commands
 3. **Upgrade your gear** (forge, refine, temper, add essences, etc.)
 4. **Level your skills** (Mining, Fishing, Woodcutting, Alchemy, Slayer)
@@ -45,7 +50,7 @@ Most players follow this rhythm:
 6. **Rest & recover** when needed (`/rest`)
 7. **Claim daily rewards** with `/checkin`
 
-As you level up, more systems unlock (especially at level 100).
+As you level up, more systems unlock (Apex at 90, Ascent/Codex at 100, etc.). Stamina and cooldown management become key.
 
 ## Essential Commands
 
@@ -64,7 +69,7 @@ Here are the most important commands grouped by category:
 ### Combat & Progression
 | Command     | Description                              |
 |-------------|------------------------------------------|
-| `/combat`   | Fight monsters (every 10 minutes)        |
+| `/combat`   | Fight monsters (stamina or 10-min CD)    |
 | `/ascent`   | Challenge the Tower of Ascension (Lvl 100+) |
 | `/codex`    | Enter the Codex (wave survival, Lvl 100+) |
 | `/uber`     | Fight Uber bosses                        |
@@ -116,13 +121,13 @@ Here are the most important commands grouped by category:
 
 ## Early Progression Tips
 
-- **Focus on combat** early — it's your main source of XP and gear.
+- **Focus on combat** early — it's your main source of XP and gear. Manage stamina to fight frequently.
 - **Don't ignore gear upgrades** — even small improvements to your weapon and armor make a big difference.
 - **Use `/rest`** when your HP is low instead of wasting potions.
 - **Claim `/checkin`** every day for free resources.
 - **Experiment with companions** — they provide strong passive bonuses.
 - Save your gold early on. Good gear and upgrades are expensive.
-- At **level 100**, the game opens up significantly with Ascent, Codex, and Uber content.
+- At **level 90** Apex unlocks; **level 100** brings Ascent, Codex, and more endgame.
 
 ## Where to Go Next
 
@@ -141,4 +146,4 @@ Here are the most important commands grouped by category:
 
 **It's all in the mind.**
 
-*Last updated: May 2026*
+*Last updated: June 2026 (full accuracy sweep for stamina system, progression unlocks, and current mechanics)*

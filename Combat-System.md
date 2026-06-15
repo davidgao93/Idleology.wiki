@@ -2,7 +2,11 @@
 
 Combat is the heart of **Idleology**. Every fight is a turn-based encounter where your stats, gear passives, monster modifiers, and smart decision-making determine the outcome.
 
-You can fight using `/combat` **every 10 minutes** (this cooldown can be reduced with certain boot passives).
+You fight using `/combat`. The system uses **stamina** (up to 10):
+- With stamina remaining: instant fight, consume 1 stamina.
+- At 0 stamina: 10-minute cooldown (reduced by Speedster passive on boots or Soul Stone imprint, min 10s).
+
+War Camp (Settlement) can generate extra combat stamina.
 
 ## How a Fight Works
 
@@ -79,6 +83,9 @@ There is a chance to encounter **Corrupted** monsters. These are significantly m
 ### Training Dojo
 Use `/dojo` to fight a customizable training dummy. Perfect for testing builds, checking your DPS, and practicing without any risk or cooldown.
 
+### Stamina & Cooldowns
+Combat stamina and the 10-minute cooldown (when out of stamina) are core. Track with `/cooldowns`. Speedster (boots or Soul Stone) is highly valued for reducing downtime. Settlement's War Camp helps generate extra stamina.
+
 ## Player Passives & Effects
 
 Your gear, companions, Codex tomes, Slayer emblems, Alchemy potions, and active Partner all influence combat in meaningful ways.
@@ -115,9 +122,10 @@ When running the **Codex**, some penalties and bonuses persist between waves (at
 - **Balance your stats** — Attack, Defence, Crit, and Damage Reduction all matter.
 - Use **`/mod_details`** frequently. It’s one of the most useful commands for understanding your power.
 - Companions and Partners provide strong passive bonuses — don’t neglect them.
-- Certain boot passives (like Speedster) reduce your combat cooldown.
+- Manage **stamina** and cooldowns (Speedster passive or War Camp helps). Use `/cooldowns`.
 - Save potions for when you really need them, or use the tavern (`/rest`) to recover.
 - Test new gear and passives in the **Dojo** before taking them into serious content.
+- Jewel charges (Paradise) and other transients reset or persist based on encounter type (normal vs Ascent vs Codex).
 
 ## Want to Go Deeper?
 
@@ -128,5 +136,7 @@ When running the **Codex**, some penalties and bonuses persist between waves (at
 Combat in Idleology rewards preparation, good gear choices, and understanding synergies between your passives and the monsters you fight.
 
 ---
+
+*Last updated: June 2026 (full accuracy sweep — added stamina system details, jewel/Paradise notes, and current combat flow)*
 
 **Good luck out there, adventurer.**
