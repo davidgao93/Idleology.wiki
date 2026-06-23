@@ -145,4 +145,4 @@ The Settlement is a deep, interconnected city-builder layer that rewards both pa
 
 **Build your ideology's legacy. One turn at a time.**
 
-*Last updated: May 2026* (sourced from `cogs/settlement.py`, `core/settlement/` (mechanics.py, constants.py, plots.py, turn_engine.py, models.py, views/*), `database/repositories/settlement.py`, `docs/design/settlement_turns_economy.md`, and cross-referenced systems in CLAUDE.md / combat / partners / uber code)
+*Last updated: June 2026* (verified current with plots, meta buildings, Uber Shrine, Black Market tree, Zeal/DT/projects/events/Nursery/Idlem; cross-checked against live `core/settlement/`, AGENTS.md, CLAUDE.md)

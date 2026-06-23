@@ -9,7 +9,7 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | Command          | Description                                                                 |
 |------------------|-----------------------------------------------------------------------------|
 | `/help`          | Full categorized command list (the source of truth inside Discord)          |
-| `/mod_details`   | **Highly recommended.** Detailed info on monster modifiers, weapon/armor/accessory/glove/boot/helmet passives, companion passives, slayer emblems, codex tomes, essences, partner skills, paradise jewels, and hematurgy passives. |
+| `/mod_details`   | **Highly recommended.** Detailed info on monster modifiers, weapon/armor/accessory/glove/boot/helmet passives, companion passives & mastery, slayer emblems & tree, codex tomes, essences, partner skills, paradise jewels, and hematurgy passives. |
 | `/getstarted`    | Quick in-game onboarding tips (complements this wiki)                       |
 | `/cooldowns`     | View all your active timers (combat, gathering, etc.)                       |
 | `/card`          | Quick profile card                                                          |
@@ -71,12 +71,13 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | `/fish`        | Active fishing mini-game                         | —                         |
 | `/woodcutting` | Woodcutting skill dashboard                      | —                         |
 | `/chop`        | Active woodcutting mini-game                     | —                         |
-| `/slayer`      | Slayer tasks and emblem management               | —                         |
+| `/slayer`      | Slayer tasks, emblems, and Mastery Tree          | —                         |
 | `/alchemy`     | Alchemy transmutation and potion passives        | —                         |
 | `/consume`     | Equip monster parts for permanent Max HP         | —                         |
 | `/hematurgy`   | Manage powerful blood-based passives             | Level 50+ (requires Hatchery) |
 | `/hatchery`    | Incubate eggs into monsters / ideology workers   | Level 50+ (requires Hatchery building) |
 | `/paradise`    | Jewel of Paradise — active combat skill jewels and passives | Endgame |
+| `/companions`  | Manage combat companions (passives, active slots, Mastery tree, Ranch cookies) | Level 40+ |
 
 ## Social, Economy & Settlement
 

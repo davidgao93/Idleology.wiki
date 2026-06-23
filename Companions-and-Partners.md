@@ -42,6 +42,23 @@ Feed companions items to gain XP. Higher-level companions provide stronger passi
 - Max Level: **100**
 - Feeding higher-quality or upgraded items gives more XP.
 
+### Companion Mastery
+Companions have a dedicated long-term **Mastery** progression system, accessed with the **✨ Mastery** button in the `/companions` hub (unlocks as you gain companions).
+
+**Kinship Points (KP)** are the currency:
+- Earned from overflow XP when leveling companions (50 overflow XP = 1 KP).
+- Permanent investment (with a reset option using resources).
+
+**Three mastery branches**:
+
+| Branch            | Focus                          | Key Benefits |
+|-------------------|--------------------------------|--------------|
+| **Forager's Pack** (🌿) | Loot volume & window          | +Loot find chance per companion; 20% chance for extra item on rolls; extend accumulation from 48h → 72h |
+| **Loot Affinity** (🎯) | Biased high-value loot        | Choose primary focus (Gold / Runes / Keys) for heavily weighted rolls; unlock secondary focus; extra rolls on biases |
+| **Bonded** (⚔️)     | Passive power & awakening     | All active companion passives +10% (or more); Elite Bond makes Gemini balanced passives +1 tier; Legend Pact for even stronger effects with 2+ actives |
+
+Mastery effects apply automatically to active companions' hourly loot cycles and boost their combat passive contributions. This is the primary way to scale companion power and income deep into endgame.
+
 ## Partners
 
 Partners are **named NPC allies** recruited through a gacha system at the Partner Guild. They are more complex and powerful than companions, with active skills and dispatch capabilities.
@@ -108,17 +125,17 @@ Reaching 100 affinity fully unlocks a partner’s alternate portrait.
 |--------------------------|----------------------------------|---------------------------------------|
 | **Acquisition**          | Random combat drops             | Gacha (Partner Guild)                 |
 | **Main Strength**        | Passive stat bonuses + loot     | Active skills + Dispatch system       |
-| **Customization**        | Passive rerolling + Awakening   | Skill upgrades + Rerolling            |
-| **Endgame Value**        | Very good passive income        | Extremely high (especially 6★)        |
-| **Complexity**           | Simple                          | More complex (skills, dispatch, affinity) |
+| **Customization**        | Passive rerolling + Awakening + Mastery tree | Skill upgrades + Rerolling            |
+| **Endgame Value**        | Excellent (with Mastery scaling loot/passives) | Extremely high (especially 6★)        |
+| **Complexity**           | Simple + Mastery choices        | More complex (skills, dispatch, affinity) |
 | **Max Level**            | 100                             | 100                                   |
 
 ## Recommendations
 
 - **Early game**: Focus on getting a few good companions active for passive income and stat bonuses.
-- **Mid game**: Start pulling partners and building a small roster.
-- **Late game**: Prioritize 6★ partners with strong signature skills and good combat/dispatch synergy.
-- Use the in-game menus to manage both systems — they have detailed views for skills, dispatch timers, and affinity.
+- **Mid game**: Start pulling partners and building a small roster. Begin investing companion overflow XP into Mastery (Forager or Bonded branches are strong early).
+- **Late game**: Prioritize 6★ partners with strong signature skills and good combat/dispatch synergy. Max out Companion Mastery branches for massive passive loot and stat scaling.
+- Use the in-game menus to manage both systems — they have detailed views for skills, dispatch timers, affinity, and the Companion Mastery tree.
 
 Both systems are designed to reward long-term investment and smart team building.
 

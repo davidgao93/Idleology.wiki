@@ -4,7 +4,7 @@ This page is for contributors and anyone interested in the internal structure of
 
 The project has a very strict, well-defined layered architecture. Following the patterns exactly is required to keep the codebase maintainable. Deviating creates technical debt.
 
-For the most complete and up-to-date reference (including detailed examples and newer subsystems), always consult the source files in the repo:
+For the most complete and up-to-date reference (including detailed examples and newer subsystems such as Companion Mastery, Slayer Tree, Settlement plots/Zeal/DT/projects/Uber Shrine/Black Market tree, full Apex Soul Stone mechanics, etc.), always consult the source files in the repo:
 - [AGENTS.md](../AGENTS.md) — Portable guide optimized for AI coding agents.
 - [CLAUDE.md](../CLAUDE.md) — The authoritative, detailed developer guide.
 
@@ -41,6 +41,7 @@ core/          → Game logic, models, UI views, and pure mechanics
     equipment_mechanics.py   → Forge, refine, temper, imbue, potential
     essence_mechanics.py     → Essence stat calculations
     essence_views.py         → Essence management UI
+  hatchery/    → Hatchery (egg incubation) UI + mechanics
 database/
   __init__.py  → DatabaseManager (single entry point)
   base.py      → BaseRepository
@@ -109,11 +110,11 @@ Split when a single file would exceed ~600–800 lines or when distinct sub-feat
 2. **Repository** → New or extended method in the appropriate `database/repositories/*.py`.
 3. **Model** → Update `core/models.py` (or a run-scoped dataclass in `core/<module>/mechanics.py`).
 4. **Logic** → Pure functions in `core/<module>/mechanics.py`.
-5. **UI** → Extend `BaseView`. Stateless parts in `ui.py` or `<module>.py`. Split views/ if complex.
+5. **UI** → Extend `BaseView`. Stateless parts in `ui.py` or `<module>.py`. Split views/ if complex (inventory/settlement pattern).
 6. **Command** → Thin handler in `cogs/<module>.py`.
-7. **State** → Use `state_manager.set_active` / `clear_active` for interactive features.
+7. **State** → Use `state_manager.set_active` / `clear_active` for interactive features (upgrade subviews rely on `_processing` guard).
 8. **Assets/Images** → Flag new entity types for `scripts/audit_images.py` etc.
-9. **Tests/Docs** → Update relevant docs and (if applicable) tests.
+9. **Tests/Docs** → Update relevant docs (wiki, AGENTS.md, CLAUDE.md) and (if applicable) tests.
 
 ## Common Patterns & Gotchas
 
@@ -133,8 +134,9 @@ Split when a single file would exceed ~600–800 lines or when distinct sub-feat
 - Do not skip defer before DB writes or long work.
 - Do not add speculative abstractions.
 - Do not forget to clear active state on all exit paths.
-- Do not hardcode modifier values outside the modifier registry.
+- Do not hardcode modifier values outside `core/combat/mobgen/modifier_data.py`. Use `monster.get_modifier_value(name)`.
 - Do not mutate state on a button without a `_processing` guard.
+- State sessions have no auto-expiry — always explicitly `clear_active` on navigation/exit paths.
 
 ## Getting Started as a Contributor
 
@@ -152,4 +154,4 @@ See also the main [README.md](../README.md) for installation and high-level usag
 
 **It's all in the mind — and in the code structure.**
 
-*Last updated: May 2026* (sourced primarily from AGENTS.md and CLAUDE.md, cross-checked against README.md, current directory structure, and wiki links)
+*Last updated: June 2026* (synced recent systems: Companion Mastery, Slayer Tree, Settlement details, state manager notes, repo expansions, and architecture updates from AGENTS.md / CLAUDE.md + live code)

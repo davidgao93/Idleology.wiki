@@ -98,15 +98,16 @@ Split when a single file would exceed ~600–800 lines or when a second distinct
 
 ### Database (`database/`)
 - All SQL lives in `database/repositories/`.
-- Access via `bot.database.<repo>` (e.g. `users`, `equipment`, `settlement`, `slayer`, `paradise`, `maw`, etc.).
+- Access via `bot.database.<repo>` (e.g. `users`, `equipment`, `settlement`, `settlement_materials`, `plots`, `slayer`, `apex`, `alchemy`, `hematurgy`, `quests`, `paradise`, `maw`, etc.).
 - Call `await repo.commit()` after every write.
-- Full list of repositories is maintained in AGENTS.md / CLAUDE.md.
+- Full list of repositories (plus internal `eggs`, `tutorials`) is maintained in AGENTS.md / CLAUDE.md.
 
 ## Key Models (High-Level)
 
-- **Player**: Central dataclass. Includes stats, equipped gear, active companions/partners, monster parts, alchemy data, codex tomes, ascension unlocks, combat multipliers, transient state (`player.cs`), and per-run state (`player.run`).
+- **Player**: Central dataclass. Includes stats, equipped gear, active companions/partners, monster parts, alchemy data, codex tomes, ascension unlocks, combat multipliers, transient state (`player.cs`), per-run state (`player.run`), companion mastery fields, slayer tree nodes, settlement buffs, and more.
 - **Equipment models**: `Weapon`, `Armor`, `Accessory`, `Glove`, `Boot`, `Helmet` (built via factory).
 - **Companion**, **Partner**, **Monster**, **MonsterModifier**, **CodexTome**, **Settlement** / **Building**, **DelveState**, etc.
+- Newer progression: Companion Mastery (kinship points + branches), Slayer Mastery Tree (nodes with choices).
 
 Full details and additional models live in CLAUDE.md.
 
@@ -133,12 +134,13 @@ See AGENTS.md / CLAUDE.md for the full module list, import conventions, state re
 - Consume / Hematurgy (body parts + blood passives + Hatchery)
 - Delve (paid mining expeditions)
 - Partners (gacha + dispatch + affinity)
-- Settlement (buildings, workers, Black Market, projects, events, zeal/DT economy)
-- Slayer (tasks + emblems)
+- Settlement (buildings, workers, Black Market, projects, events, zeal/DT economy, plots/meta buildings, Uber Shrine, Nursery, Idlem Foundry)
+- Slayer (tasks + emblems + Mastery Tree)
 - Alchemy (transmutation + distilled potion passives)
 - Journey (one-time level milestones)
 - PvP Duels
-- And supporting systems: Gathering (with Artisan Mastery), Quests, etc.
+- Apex (zone hunts + Soul Stone imprints + meta shards)
+- And supporting systems: Gathering (with Artisan Mastery), Quests, Companion Mastery, etc.
 
 ## Adding a New Feature — Checklist
 
@@ -147,16 +149,18 @@ See AGENTS.md / CLAUDE.md for the full module list, import conventions, state re
 3. **Logic** → Pure functions in `core/<module>/mechanics.py`.
 4. **UI** → Extend `BaseView`; put stateless builders in `ui.py` or `<module>.py`; split `views/` if complex (follow inventory pattern).
 5. **Command** → Thin handler only in `cogs/<module>.py`.
-6. **State** → Use `state_manager.set_active` / `clear_active` for interactive features.
+6. **State** → Use `state_manager.set_active` / `clear_active` for interactive features. Upgrade sub-views use `_processing` guard instead of re-checking is_active.
 7. **Assets** → Flag new entities for the image audit/upload scripts.
-8. **Tests/Docs** → Update relevant documentation.
+8. **Tests/Docs** → Update relevant documentation (including AGENTS.md / CLAUDE.md when architecture changes).
 
 ## Common Patterns & Gotchas
 
 - Fetch player + gear via `database.users.get` + factory functions.
 - Child views inherit via `parent=`.
 - Every state-mutating button needs a `_processing` re-entry guard.
+- `state_manager`: `set_active` on top-level interactive starts; `clear_active` on every explicit exit (no time-based expiry; `BaseView.on_timeout` helps but explicit is required for navigation).
 - Combat state resets follow a strict matrix (documented in AGENTS.md).
+- See AGENTS.md for full details on Player fields (mastery, slayer tree, etc.), Settlement plots/Zeal, modifier usage (`get_modifier_value`), and repo list.
 - Passive and modifier effects must go through the validated registries.
 - Image assets are managed centrally — use the scripts.
 
@@ -186,4 +190,4 @@ See the main [README.md](../README.md) for setup and the "Contributing" section.
 
 **Follow the layers. Keep the code clean.**
 
-*Last updated: May 2026* (sourced from AGENTS.md, CLAUDE.md, README.md architecture sections, and verified against the current codebase structure)
+*Last updated: June 2026* (updated models, systems lists, repos, checklist, common patterns, and state notes for Companion/Slayer Mastery, Settlement depth, etc.; aligned with current AGENTS.md + code)

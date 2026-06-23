@@ -8,11 +8,12 @@ Access it with `/slayer`.
 
 Your Slayer profile tracks:
 - **Level & XP**: Progresses independently. Higher levels unlock more emblem slots and better boss tasks.
-- **Points**: Currency for skipping tasks (15 points to skip current task).
-- **Materials**: Violent Essence and Imbued Hearts (used for emblem upgrades).
+- **Points**: Currency for skipping tasks and investing in the Mastery Tree.
+- **Materials**: Violent Essence and Imbued Hearts (used for emblem upgrades and tree resets).
 - **Active Task**: Current hunt target (species + quantity, or a boss task).
+- **Mastery Tree progress**: Nodes owned across Taskmaster, Hunter, and Purveyor branches.
 
-Slayer tasks tick automatically during normal combat when you have an active task. Kills of the assigned species (or specific boss) count toward progress.
+Slayer tasks tick automatically during normal combat when you have an active task. Kills of the assigned species (or specific boss) count toward progress. The Mastery Tree further modifies task generation, rewards, and your effectiveness against targets.
 
 ## Tasks
 
@@ -70,6 +71,38 @@ These are used exclusively to **upgrade emblems**:
 
 Upgrades are rolled from the emblem management screen. Higher-tier emblems are significantly stronger, especially the damage and drop-rate passives.
 
+## Slayer Mastery Tree
+
+In addition to emblems, the Slayer system features a **Mastery Tree** (accessible from the main `/slayer` dashboard). This provides deep customization for tasks, points, materials, and combat power against your assigned targets.
+
+**How it works:**
+- Earn **Slayer Points** primarily through task completions (bonuses from tree nodes increase this).
+- Spend points on nodes in three branches. Most nodes are straightforward unlocks; Hunter branch nodes involve meaningful choices.
+- Tree progress is permanent until you reset (costs Violent Essence and refunds most points).
+- Effects apply automatically to task generation, rewards, and combat vs. your current slayer task species (and sometimes bosses).
+
+**Branches:**
+
+- **Taskmaster** (task quality & XP):
+  - Oversized Contract: Tasks are +20% larger (more kills = more rewards/XP).
+  - Favored Target: Much higher chance of receiving valuable boss tasks.
+  - Executioner's High: 50% chance to double the XP burst on task completion.
+  - Relentless: Flat +250 Slayer XP per kill while a task is active.
+
+- **Hunter** (direct combat power vs. your task species — choice nodes):
+  - Slayer's Edge: Choose +Accuracy, +Crit Chance, or +ATK vs target species.
+  - Hunter's Resolve: Choose +PDR%, +flat FDR, or +DEF vs target species.
+  - Killing Blow: Choose big damage bonus or damage reduction vs target.
+  - Apex Predator: 5% chance to instantly slay non-boss targets on hit, **or** chance for next encounter to spawn a powerful Zenith monster (high stats + guaranteed Imbued Heart drop).
+
+- **Purveyor** (economy & convenience):
+  - Black Contract: Task skips cost 30% fewer Slayer Points.
+  - Slayer's Fortune: +25% bonus Slayer Points on every task completion.
+  - Material Market: Unlock the ability to buy Violent Essence directly with points.
+  - Essence Exchange: Unlock the ability to buy Imbued Hearts directly with points.
+
+The tree creates strong feedback loops: better tasks → more points and materials → stronger emblems and more tree investment.
+
 ## Leveling
 
 Slayer levels are gained purely through task completion XP. The XP curve is steep at higher levels.
@@ -83,24 +116,25 @@ Benefits:
 
 - Always have an active task — free passive progress while doing normal combat.
 - Prioritize boss tasks when available; they give massive XP and help with Uber content.
-- Don't hoard points — skipping a bad task (e.g., a low-value species when you need materials) is often worth 15 points.
+- Don't hoard points — skipping a bad task (e.g., a low-value species when you need materials) is often worth the cost (reduced further by tree nodes). Invest surplus points into the Mastery Tree early.
+- Balance emblem upgrades with tree investment. Taskmaster and Purveyor accelerate your emblem progression; Hunter nodes give direct combat power vs. your current targets.
 - Focus emblem upgrades on high-impact passives first (Slayer Damage, Boss Damage, Double Progress, Material Drops).
 - The "Double Task Progress" and "Slayer Material Drops" passives create strong feedback loops for faster leveling and more upgrades.
 - Corrupted Attunement is a long-term play for more corrupted encounters (which tie into Consume/Hematurgy and other endgame systems).
-- Slayer synergizes heavily with combat passives, gear choices, and endgame bosses.
+- Slayer synergizes heavily with combat passives, gear choices, and endgame bosses. Hunter tree choices let you specialize defenses or offenses against your current task species.
 
 ## Related Systems
 
-- [[Combat System|Combat System]] — Where tasks progress and emblem passives shine.
+- [[Combat System|Combat System]] — Where tasks progress, tree bonuses (Hunter branch) apply, and emblem passives shine.
 - [[Uber Bosses|Uber Bosses]] — Boss tasks are direct preparation for pinnacle content.
 - [[Quests|Quests]] — Slayer task completions can tick certain quest contracts.
-- [[Modifiers|Modifiers]] & [[Passives|Passives]] — Emblem effects are another layer of combat customization.
+- [[Modifiers|Modifiers]] & [[Passives|Passives]] — Emblem effects + tree nodes are another layer of combat customization.
 - [[Gathering|Gathering]] & [[Settlement|Settlement]] — Indirect ties via materials and economy.
 
-Slayer is a steady, combat-native progression path that rewards consistent play and smart emblem investment.
+Slayer is a steady, combat-native progression path that rewards consistent play and smart emblem + tree investment.
 
 ---
 
 **Hunt. Upgrade. Dominate.**
 
-*Last updated: May 2026* (sourced from `cogs/slayer.py`, `core/slayer/mechanics.py`, `core/slayer/views.py`, `database/repositories/slayer.py`, CLAUDE.md notes, and cross-referenced combat/quest/uber systems)
+*Last updated: June 2026* (updated with Mastery Tree details; sourced from `cogs/slayer.py`, `core/slayer/mechanics.py` (SLAYER_TREE_NODES), `core/slayer/views.py`, `database/repositories/slayer.py`, combat integration, and cross-referenced systems)

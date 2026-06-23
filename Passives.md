@@ -76,10 +76,13 @@ Companions provide strong passive stat bonuses (Attack %, Defence %, Hit, Crit, 
 - **Awakening** via Gemini Engram adds a second "Balanced Passive" of a different type, massively increasing value.
 - Higher level companions give stronger effects.
 - Active companions also generate passive loot over time.
+- **Companion Mastery** (✨ button in `/companions`) scales passive values (Bonded branch) and massively boosts loot (Forager's Pack / Loot Affinity branches). Kinship Points come from overflow companion XP.
 
 ## Slayer Emblems
 
 Detailed in the [[Slayer|Slayer]] page. 5 slots with tiered passives (Slayer Damage, Boss Damage, Gold/XP Find, Crit, Task Progress, Material Drops, Corrupted Find, etc.). Upgraded with Violent Essence and Imbued Hearts.
+
+The **Slayer Mastery Tree** (also in `/slayer`) provides additional task/XP/material bonuses and choice-based combat passives vs your current task species (Hunter branch). See [[Slayer|Slayer]].
 
 ## Codex Tomes
 
@@ -130,7 +133,7 @@ Partners have Combat skills (up to 10, effects in fights) and Dispatch skills (u
 
 ## Tips for Passives
 
-- **/mod_details** is your best friend — it shows every category (weapon, armor, accessory, glove, boot, helmet, essence, companion, slayer, codex, partner, paradise, hematurgy, monster modifiers) with exact scaling and descriptions.
+- **/mod_details** is your best friend — it shows every category (weapon, armor, accessory, glove, boot, helmet, essence, companion, slayer, codex, partner, paradise, hematurgy, monster modifiers) with exact scaling and descriptions. Mastery trees are viewed in their respective hubs (`/companions`, `/slayer`, `/gather`).
 - Test everything in the **Dojo** (`/dojo`).
 - Synergies matter enormously: Celestial + Ward, Infernal + Soulreap for Ascent, Gemini awakening for companions, Skiller boots + Gathering Mastery, etc.
 - Corrupted essences and high-tier Infernal/Celestial/Void passives are endgame-defining.
@@ -143,4 +146,4 @@ Passives turn raw stats and gear into unique playstyles. The depth comes from mi
 
 **Build your legend through layers of power.**
 
-*Last updated: May 2026* (sourced from `core/character/passive_data.py`, `core/character/passive_formatters.py`, `core/combat/calc/calcs.py`, `core/character/profile_ui.py`, system-specific files in alchemy/paradise/hematurgy/companions, CLAUDE.md architecture notes, and in-game `/mod_details` + `/passives` behavior)
+*Last updated: June 2026* (added Companion Mastery and Slayer Tree notes; sourced from passive data + `core/companions/mastery.py`, `core/slayer/mechanics.py`, system files, and `/mod_details`)
