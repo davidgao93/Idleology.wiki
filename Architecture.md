@@ -1,193 +1,145 @@
 # Architecture Overview
 
-Idleology follows a strict, layered architecture designed for maintainability in a complex Discord bot. Deviating from these patterns creates technical debt. All contributors (and AI agents) must follow the rules exactly.
+Idleology uses a layered structure that separates Discord command handling from game logic, UI, and persistence. This organization developed alongside the many systems in the game.
 
-The authoritative sources for the full details are:
-- [AGENTS.md](../AGENTS.md) (portable, agent-optimized guide)
-- [CLAUDE.md](../CLAUDE.md) (complete developer reference)
-
-This wiki page provides a high-level overview.
+The project is primarily vibe-coded: design principles are generally followed and have proven useful for maintainability, but there are inconsistencies and legacy patterns in places. This page simply describes the architecture as it exists.
 
 ## High-Level Structure
 
 ```
-cogs/          → Discord command handlers (thin entry points only)
-core/          → Game logic, models, UI views, and pure mechanics
-  base_view.py → Global base class for ALL Discord views
-  models.py    → Dataclass wrappers for DB rows + computed properties
+cogs/          → Discord command handlers (primarily thin entry points)
+core/          → Game logic, models, UI views, and mechanics
+  base_view.py → Base class used by most Discord views
+  models.py    → Backward-compat shim re-exporting dataclasses (see combat/items/settlement/partner models)
   util.py
+  images.py    → Central image URL handling
+  npc_voices.py
   [module]/
-    mechanics.py / logic.py  → Pure math and business logic (no I/O)
+    mechanics.py / logic.py  → Business logic and calculations
     views.py                 → Primary discord.ui.View classes (simpler modules)
-    views/                   → View subdirectory (preferred for complex modules)
-      list_view.py           → Paginated list views
-      detail_view.py         → Item/entity detail + action views
-      gear_view.py           → Unified multi-slot views
-      modals.py              → Modal dialogs
-    upgrades/                → Upgrade-flow views (if module has upgrades)
-      base.py                → BaseUpgradeView parent
-      weapon.py / armor.py / accessory.py
-    ui.py / <module>.py      → Stateless embed/component builders
-    data.py                  → Asset loading and lookup tables
+    views/                   → View subdirectory (used in complex modules)
+      list_view.py, detail_view.py, gear_view.py, modals.py, ...
+    upgrades/                → Upgrade flow views
+    ui.py / <module>.py      → Stateless embed and component builders
+    data.py                  → Asset / lookup data
   items/
-    factory.py               → DB tuple → dataclass constructors
-    equipment_mechanics.py   → Upgrade logic (forge, refine, temper, imbue, potential)
-    essence_mechanics.py     → Essence stat calculation
-    essence_views.py         → Essence management UI
+    models.py                → Equipment dataclasses (Weapon etc.)
+    factory.py               → DB rows → equipment dataclasses
+    equipment_mechanics.py   → Forge, refine, temper, imbue, potential, etc.
+    essence_mechanics.py
+    essence_views.py
+  combat/                    → Combat engine + Player model (subdivided)
 database/
-  __init__.py  → DatabaseManager (single entry point)
+  __init__.py  → DatabaseManager (single entry point, exposes repositories)
   base.py      → BaseRepository
-  repositories/ → All SQL lives here
-assets/        → CSV/JSON/TXT game data (monsters, items, exp tables, partners, etc.)
-scripts/       → One-off maintenance scripts (image audit, reseed, upload)
+  repositories/ → SQL code lives here
+assets/        → Game data (monsters.csv, partners.csv, exp tables, etc.)
+scripts/       → One-off tools (image handling, migrations, audits)
 ```
 
-**Core principle**: Cogs are thin. All business logic lives in `core/`. All SQL lives exclusively in `database/repositories/`.
+**Guiding idea**: Keep cogs light. Put gameplay logic and views in `core/`. Keep all SQL in `database/repositories/`.
 
-## BaseView (Mandatory for All Views)
+## BaseView
 
-Every `discord.ui.View` **must** extend `core/base_view.py:BaseView`.
+Most views inherit from `core/base_view.py:BaseView` (rather than `discord.ui.View` directly).
 
-```python
-class BaseView(ui.View):
-    def __init__(
-        self,
-        bot,
-        user_id: str | None = None,
-        server_id: str | None = None,
-        *,
-        parent: "BaseView | None" = None,
-        timeout: int = 600,
-    )
-```
+Key points:
+- Normal views: `BaseView(bot, user_id=..., server_id=...)`
+- Child / sub-views: `BaseView(bot, parent=parent_view)` to inherit identity
+- Supplies `self.bot`, user/server IDs, `interaction_check()`, and timeout cleanup that clears active state via `state_manager`
+- After sending a response, code usually does `view.message = await ...`
 
-- **Normal init**: Pass `user_id` and `server_id`.
-- **Child init**: Pass `parent=...` to inherit `user_id`/`server_id`.
-- Provides: `self.bot`, ownership checks via `interaction_check()`, automatic cleanup on timeout (calls `state_manager.clear_active`).
-- Always set `view.message = await response...` after sending.
-- **Rule**: Never extend `discord.ui.View` directly.
+## Module Splitting Patterns
 
-## View Organization (Preferred Pattern)
+Complex areas split code:
 
-Complex modules follow the `core/inventory/` model:
+- `core/inventory/`: `inventory.py` (stateless builders) + `views/` + `upgrades/`
+- `core/settlement/views/`: multiple focused files (construction, black_market, dashboard, plots, etc.)
+- `core/combat/`: `calc/`, `turns/`, `mobgen/`, `economy/`, `ui/`, `views/`, `dojo/`
+- Similar splits appear in `partners/`, `alchemy/`, `character/`, `codex/`, `apex/`, etc.
 
-- `inventory.py` (or equivalent): Stateless embed/component builders.
-- `views/`: Split into focused files (`list_view.py`, `detail_view.py`, `gear_view.py`, `modals.py`).
-- `upgrades/`: Use `BaseUpgradeView` as parent; `go_back()` returns to a fresh detail view.
-- `__init__.py`: Re-exports the public API.
+Stateless UI building is normally kept in separate files (`ui.py`, `inventory.py`, etc.) rather than inside View classes.
 
-Settlement follows the same split (e.g. `views/base.py`, `construction.py`, `black_market.py`, `dashboard.py`, etc.).
+When a file grows large or a distinct sub-feature appears, splitting is common.
 
-Split when a single file would exceed ~600–800 lines or when a second distinct sub-feature appears.
-
-## Layer Rules
+## Layers (as implemented)
 
 ### Cogs (`cogs/`)
-- Thin handlers only. Validate, call into `core/`, render.
-- No business logic.
-- No raw SQL — always use `self.bot.database.<repository>`.
-- Always `await interaction.response.defer()` before DB writes or slow work.
-- Check `state_manager.is_active(user_id)` before interactive operations.
-- Set/clear active state around long-running features.
+- Register commands and act as thin coordinators.
+- Common pattern: check state, defer, fetch data via `bot.database.*`, construct a view from core, send it.
+- A few simpler or legacy View classes are defined directly inside cogs (inheriting BaseView).
 
 ### Core (`core/`)
-- `models.py`: Pure dataclasses + `@property` computed values. No DB calls.
-- `mechanics.py` / `logic.py`: Static methods, pure functions. **No I/O**.
-- Views and UI builders: All extend `BaseView`. Stateless parts live outside view classes.
-- Use `core/items/factory.py` for all equipment construction (`create_weapon`, `create_armor`, etc.).
+- `models.py`: backward-compat re-export shim. Actual dataclasses live in `core/combat/models.py` (Player), `core/items/models.py`, etc. No DB calls in models.
+- `<module>/mechanics.py` (or logic.py): functions that implement rules.
+- Views extend BaseView.
+- Equipment is usually built via `core/items/factory.py`.
+- `core/combat/` is a larger self-contained subsystem.
 
 ### Database (`database/`)
-- All SQL lives in `database/repositories/`.
-- Access via `bot.database.<repo>` (e.g. `users`, `equipment`, `settlement`, `settlement_materials`, `plots`, `slayer`, `apex`, `alchemy`, `hematurgy`, `quests`, `paradise`, `maw`, etc.).
-- Call `await repo.commit()` after every write.
-- Full list of repositories (plus internal `eggs`, `tutorials`) is maintained in AGENTS.md / CLAUDE.md.
+- All raw SQL is in `database/repositories/`.
+- Access: `bot.database.users`, `bot.database.equipment`, `bot.database.settlement`, `bot.database.partners`, `bot.database.slayer`, `bot.database.codes`, `bot.database.maw`, etc. (see `database/__init__.py` for the full current list).
+- Writes are typically followed by `await repo.commit()`.
+- Currencies were migrated to a dedicated `player_currencies` table (runes, keys, tomes, curios, fragments, etc.). Access and mutations go through users repo helpers (`modify_currency`, etc.) rather than the main user row.
 
-## Key Models (High-Level)
+## Key Models
 
-- **Player**: Central dataclass. Includes stats, equipped gear, active companions/partners, monster parts, alchemy data, codex tomes, ascension unlocks, combat multipliers, transient state (`player.cs`), per-run state (`player.run`), companion mastery fields, slayer tree nodes, settlement buffs, and more.
-- **Equipment models**: `Weapon`, `Armor`, `Accessory`, `Glove`, `Boot`, `Helmet` (built via factory).
-- **Companion**, **Partner**, **Monster**, **MonsterModifier**, **CodexTome**, **Settlement** / **Building**, **DelveState**, etc.
-- Newer progression: Companion Mastery (kinship points + branches), Slayer Mastery Tree (nodes with choices).
+- **Player** (re-exported from `core/models.py`; definition in `core/combat/models.py`): central dataclass. Holds level/stats/gear (populated via factory), companions, partners, monster parts (Consume), alchemy passives, codex state, ascension, slayer data, settlement context, combat transients, mastery fields, and more. Most consumable currencies (runes, keys, fragments, curios, etc.) live outside the Player dataclass in the `player_currencies` table.
+- Equipment: `Weapon`, `Armor`, `Accessory`, `Glove`, `Boot`, `Helmet` (plus essences). Built via `core/items/factory.py` and models now live in `core/items/models.py`.
+- Others: `Companion`, `Partner`, `MonsterModifier`, `CodexTome`, `Settlement`, `Building`, delve state, etc.
+- Note: `core/models.py` is now a backward-compat shim that re-exports from domain modules (`combat/models`, `items/models`, `settlement/models`, `partners/models`).
 
-Full details and additional models live in CLAUDE.md.
+## Combat Architecture
 
-## Combat Architecture (Summary)
+`core/combat/` is broken into focused areas:
+- `calc/` — math for hits, damage, crit, ward, etc.
+- `turns/` — turn engine, player/monster actions, passives, jewels.
+- `mobgen/` — encounters and modifier data.
+- `economy/` — rewards, XP, drops, victory handling.
+- `ui/` — embed builders.
+- `views/` — the many interactive UIs (regular, elemental, dojo, multiple uber variants, warnings...).
+- `dojo/` — training dummy support.
 
-`core/combat/` is split into:
-- `calc/` — Pure math (hit, damage, crit, ward, passive families).
-- `turns/` — Turn processing engine + player/monster turns + passives + jewel logic.
-- `mobgen/` — Encounter generation and modifier data.
-- `economy/` — Rewards, XP, drops, victory handling (including uber-specific).
-- `ui/` — Stateless combat embeds.
-- `views/` — All the interactive combat UIs (standard, elemental, uber variants, warnings, etc.).
-- `dojo/` — Training dummy.
+## Major Systems
 
-See AGENTS.md / CLAUDE.md for the full module list, import conventions, state reset matrix (jewels, transients across normal combat / Ascent / Codex / Uber), and rules for adding new modifiers or passives.
+- Ascent, Codex, Uber Bosses, Maw (weekly boss)
+- Settlement (buildings, workers, Black Market, projects, plots, Zeal, DT, Nursery, Idlem Foundry, Uber Shrine)
+- Partners (gacha, dispatch, affinity, boss parties)
+- Consume / Hematurgy + Hatchery
+- Slayer (tasks + Mastery Tree)
+- Alchemy (synthesis + distillation passives)
+- Apex (hunts + Soul Stones)
+- Delve, Journey, Prestige (cosmetic), Quests, Gathering skills (with mastery), PvP, Curios, Events, Minigames, Trade, Ideology, Companions (incl. mastery)
+- Codes / redeem system (flexible reward codes granting currencies and items)
 
-## Endgame & Major Systems
+## Common Patterns
 
-- Ascent (floor climbing + permanent bonuses)
-- Codex (wave survival + tomes)
-- Uber Bosses (pinnacle fights + engrams)
-- Maw (weekly world boss)
-- Prestige (cosmetics only)
-- Consume / Hematurgy (body parts + blood passives + Hatchery)
-- Delve (paid mining expeditions)
-- Partners (gacha + dispatch + affinity)
-- Settlement (buildings, workers, Black Market, projects, events, zeal/DT economy, plots/meta buildings, Uber Shrine, Nursery, Idlem Foundry)
-- Slayer (tasks + emblems + Mastery Tree)
-- Alchemy (transmutation + distilled potion passives)
-- Journey (one-time level milestones)
-- PvP Duels
-- Apex (zone hunts + Soul Stone imprints + meta shards)
-- And supporting systems: Gathering (with Artisan Mastery), Quests, Companion Mastery, etc.
+- Fetch player data then use factory functions to attach equipped gear.
+- Child views use `parent=` to avoid repeating IDs.
+- State-changing buttons usually use a `_processing` flag to avoid re-entrancy.
+- Top-level interactive features use `state_manager.set_active` / `clear_active`.
+- `BaseView.on_timeout` helps with cleanup.
+- Modifiers and passives are generally handled through registries rather than hardcoded per monster.
+- New images/assets are processed via the tools and scripts under assets/.
 
-## Adding a New Feature — Checklist
+## Adding Features (typical flow)
 
-1. **SQL** → `database/schema.sql` + new methods in the appropriate `database/repositories/*.py`.
-2. **Model** → Update `core/models.py` (or a scoped dataclass in `core/<module>/mechanics.py`).
-3. **Logic** → Pure functions in `core/<module>/mechanics.py`.
-4. **UI** → Extend `BaseView`; put stateless builders in `ui.py` or `<module>.py`; split `views/` if complex (follow inventory pattern).
-5. **Command** → Thin handler only in `cogs/<module>.py`.
-6. **State** → Use `state_manager.set_active` / `clear_active` for interactive features. Upgrade sub-views use `_processing` guard instead of re-checking is_active.
-7. **Assets** → Flag new entities for the image audit/upload scripts.
-8. **Tests/Docs** → Update relevant documentation (including AGENTS.md / CLAUDE.md when architecture changes).
+1. Schema change in `database/schema.sql` + repository methods.
+2. Model updates (usually `core/models.py` or module-local).
+3. Logic in `<module>/mechanics.py`.
+4. Views extending BaseView + any stateless builders.
+5. Thin command handler in a cog.
+6. State management around long-running interactions.
+7. Update asset pipelines if new visuals are involved.
 
-## Common Patterns & Gotchas
+## Contributing Notes
 
-- Fetch player + gear via `database.users.get` + factory functions.
-- Child views inherit via `parent=`.
-- Every state-mutating button needs a `_processing` re-entry guard.
-- `state_manager`: `set_active` on top-level interactive starts; `clear_active` on every explicit exit (no time-based expiry; `BaseView.on_timeout` helps but explicit is required for navigation).
-- Combat state resets follow a strict matrix (documented in AGENTS.md).
-- See AGENTS.md for full details on Player fields (mastery, slayer tree, etc.), Settlement plots/Zeal, modifier usage (`get_modifier_value`), and repo list.
-- Passive and modifier effects must go through the validated registries.
-- Image assets are managed centrally — use the scripts.
+Reference areas that demonstrate current factoring: `core/inventory/`, `core/combat/`, `core/settlement/`.
 
-## What NOT to Do
+Changes that fit the style of nearby code tend to integrate cleanly.
 
-- No SQL strings in cogs or core.
-- No game math in cogs.
-- No `wait_for()` — use Views.
-- Never extend `discord.ui.View` directly.
-- Always defer before slow/DB operations.
-- No speculative abstractions.
-- Always clear active state on exit paths.
-- Do not hardcode modifier values outside the registry.
-- No state mutation on buttons without guards.
+Test changes by running the bot locally.
 
-## Contributing
+See the main [README.md](../README.md) for setup instructions.
 
-1. Read [AGENTS.md](../AGENTS.md) and [CLAUDE.md](../CLAUDE.md) in full.
-2. Study the reference implementations: `core/inventory/` and `core/combat/`.
-3. Make small, focused changes that follow existing patterns.
-4. Test interactively.
-5. When in doubt, re-read the guides.
-
-See the main [README.md](../README.md) for setup and the "Contributing" section.
-
----
-
-**Follow the layers. Keep the code clean.**
-
-*Last updated: June 2026* (updated models, systems lists, repos, checklist, common patterns, and state notes for Companion/Slayer Mastery, Settlement depth, etc.; aligned with current AGENTS.md + code)
+*Last updated: June 2026 — synced with currency migration (player_currencies table), new codes repo + /redeem_code, models reorganization (shim + domain splits), settlement view logic refactors, and other June changes. The project follows the layering in spirit.*

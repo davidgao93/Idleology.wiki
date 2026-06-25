@@ -23,12 +23,12 @@ Your current level is always shown in the footer of the embeds.
 |-------|------------------------|---------------------------------------------|-------------------------------------------|-------------------------------|
 | 1     | The Beginning         | Adventurer's Blade (starter weapon) + 20 Potions | Combat, Gathering, Daily Quests, Slayer, Tavern Gambling, Equipment | /combat, /gather, /fish, /chop, /gamble, /gear, /weapons, /armor, /quests |
 | 10    | New Connections       | 10 Guild Tickets                            | Partner Guild, Trade, Settlement          | /partner, /trade, /settlement |
-| 20    | The Infinite Maw      | 3 Curios + 50,000 Gold                      | Maw of Infinity, Uber Bosses (Aphrodite)  | /maw, /uber                   |
+| 20    | The Infinite Maw      | 3 Curios + 50,000 Gold                      | Maw of Infinity, early Uber (Aphrodite)   | /maw, /uber                   |
 | 30    | Essence & Alchemy     | 3 Essences of Power + 100,000 Gold          | Calcified Monsters, Alchemy, Lucifer Gate | /consume, /gear, /alchemy     |
 | 40    | Bonds & Balance       | 3 Random Boss Keys + 150,000 Gold           | Companion System, Gemini Gate             | /companions                   |
 | 50    | Blood and Void        | 1 Void Key + 200,000 Gold                   | Hematurgy, NEET Gate, Voidforge           | /hematurgy                    |
 | 60    | Elemental Forces      | 1 Capricious Carp + 1 Sparkling Sprig + 1 Blessed Bismuth | Elemental of Elements encounter       | /gather, /fish, /chop         |
-| 70    | Veteran's Cache       | 500,000 Gold + 2–4 Random Runes             | —                                         | —                             |
+| 70    | Veteran's Cache       | 500,000 Gold + 2–4 Random Runes             | Uber lobby / encounters                   | /uber                         |
 | 80    | The Codex             | 1 Antique Tome                              | Codex (wave survival)                     | /codex                        |
 | 90    | The Edge of Everything| 500,000 Gold                                | Apex Hunts, Soul System                   | /apex, /soul                  |
 | 100   | Pinnacle              | 1 Pinnacle Key                              | Corrupted Monsters, Ascent Mode, Evelynn Gate | /ascent                    |
@@ -45,7 +45,7 @@ Rewards are permanent and cannot be claimed again on the same character.
 
 ## Tips
 
-- Check `/journey` regularly after big level-ups — many milestones unlock entire new gameplay loops (e.g., Settlement at 10, Codex at 80, Apex at 90).
+- Check `/journey` regularly after big level-ups — many milestones unlock entire new gameplay loops (e.g., Settlement at 10, Uber at 70, Codex at 80, Apex at 90).
 - Early milestones are especially valuable for new players (starter gear, tickets, curios, keys).
 - Later milestones focus on high-value endgame currencies (tomes, pinnacle keys, elemental materials).
 - The systems unlocked column is a great quick reference for what becomes available at each tier.
@@ -57,4 +57,4 @@ Journey is a "set it and forget it" progression tracker that rewards consistent 
 
 **Every level is a step on the path.**
 
-*Last updated: May 2026* (sourced from `cogs/journey.py`, `core/journey/rewards.py`, `core/journey/views.py`, `database/repositories/journey.py`, and CLAUDE.md notes)
+*Last updated: June 2026* (uber lobby now at 70 per recent move)

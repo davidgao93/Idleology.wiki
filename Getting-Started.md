@@ -50,7 +50,7 @@ Most players follow this rhythm:
 6. **Rest & recover** when needed (`/rest`)
 7. **Claim daily rewards** with `/checkin`
 
-As you level up, more systems unlock (Apex at 90, Ascent/Codex at 100, etc.). Stamina and cooldown management become key.
+As you level up, more systems unlock (Uber at 70, Apex at 90, Ascent/Codex at 100, etc.). Stamina and cooldown management become key.
 
 ## Essential Commands
 
@@ -127,7 +127,7 @@ Here are the most important commands grouped by category:
 - **Claim `/checkin`** every day for free resources.
 - **Experiment with companions** — they provide strong passive bonuses.
 - Save your gold early on. Good gear and upgrades are expensive.
-- At **level 90** Apex unlocks; **level 100** brings Ascent, Codex, and more endgame.
+- At **level 70** Uber unlocks; **level 90** Apex; **level 100** brings Ascent, Codex, and more endgame.
 
 ## Where to Go Next
 

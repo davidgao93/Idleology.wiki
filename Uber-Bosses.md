@@ -6,7 +6,7 @@ These fights are significantly harder than normal combat or even Ascent/Codex co
 
 ## Accessing Uber Encounters
 
-- Use the `/uber` command (unlocks at **Level 20**).
+- Use the `/uber` command (unlocks at **Level 70**).
 - This opens the **Uber Hub** — a menu with five bosses.
 - Each boss requires a specific **Sigil** currency (entry cost: **3 sigils**).
 - A **readiness assessment** (powered by the Dojo engine) shows how prepared your current build is.
@@ -124,4 +124,4 @@ Uber bosses represent the "pinnacle of power" — consistent clears are how you 
 
 **Shatter the sovereigns. Claim the engrams.**
 
-*Last updated: May 2026* (sourced from `cogs/uber.py`, `core/combat/views/views_uber*.py`, `core/combat/economy/uber_rewards.py`, `database/repositories/uber.py`, partner dispatch logic, and cross-referenced Settlement/essence systems)
+*Last updated: June 2026* (uber lobby access raised to Level 70; sourced from live cogs/uber + combat/uber files)

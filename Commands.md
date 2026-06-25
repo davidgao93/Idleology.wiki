@@ -16,6 +16,7 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | `/stats`         | Detailed character statistics                                               |
 | `/sheet`         | Full character sheet                                                        |
 | `/journey`       | View level milestone rewards and claim one-time progression bonuses         |
+| `/redeem_code`   | Redeem an admin-issued code for currencies, runes, keys, curios, etc.       | Ephemeral result |
 
 ## Character & Progression
 
@@ -37,7 +38,7 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | `/combat`   | Core turn-based monster fights (every ~10 min)   | —               |
 | `/ascent`   | Tower of Ascension (endless floors + permanent bonuses) | Level 100+ |
 | `/codex`    | Wave-based challenge with chapters, boons, and tomes | Level 80+ (Antique Tome) |
-| `/uber`     | Challenge Uber bosses for engrams and rare materials | High level     |
+| `/uber`     | Challenge Uber bosses for engrams and rare materials | Level 70+      |
 | `/maw`      | Weekly world boss (Maw of Infinity)              | —               |
 | `/apex`     | Apex Hunt lobby (dangerous zones, soul stones, imprints) | Level 90+ |
 | `/soul`     | Direct access to your Soul Stone (Apex imprints) | Level 90+      |
@@ -89,6 +90,7 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | `/checkin`     | Claim daily rewards                              |
 | `/rest`        | Heal at the tavern (cheaper than potions)        |
 | `/curios`      | Open curios and puzzle boxes for random rewards  |
+| `/redeem_code` | Redeem admin-issued codes for bundles of currencies/runes/keys/etc. | Ephemeral confirmation |
 | `/trade`       | Send gold or items to another player             |
 | `/gamble`      | Casino minigames in the tavern                   |
 | `/poe`         | Path of Exile trivia game (fun)                  |
@@ -98,6 +100,7 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 These are restricted (owner-only or server setup):
 
 - `/setup_events` — Configure random events channel
+- Prefix command `&create_code CODE {json rewards} [--admin] [--max N]` (owner) — generate redeemable codes
 - Various `/sync`, `/reload`, `/debug`, etc. (owner cog)
 
 ## Special & Highly Recommended
@@ -114,7 +117,7 @@ Use it constantly while learning gear, planning builds, or pushing endgame.
 - Almost every command opens an interactive view — explore the buttons!
 - Many systems have **maxx / auto** buttons for repetitive actions once you have resources.
 - Cooldowns are per-command and shown clearly with `/cooldowns`.
-- Level gates exist for Ascent (100), Codex (~80), Apex (90), Hematurgy/Hatchery (50), etc.
+- Level gates exist for Ascent (100), Codex (~80), Apex (90), Uber (70), Hematurgy/Hatchery (50), etc.
 - Use `/rest` liberally early on instead of burning potions.
 
 ## Where to Go Next
@@ -128,4 +131,4 @@ Use it constantly while learning gear, planning builds, or pushing endgame.
 
 **The full command surface lives in Discord — use `/help` and `/mod_details` in-game for the most up-to-date details.**
 
-*Last updated: May 2026* (sourced from live cogs and in-game help)
+*Last updated: June 2026* (added /redeem_code and owner create_code from new codes system; cross-checked recent cogs)
