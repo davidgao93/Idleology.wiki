@@ -81,4 +81,4 @@ Quests tie nearly every major system together, rewarding consistent play across 
 
 **Contracts accepted. Glory awaits.**
 
-*Last updated: May 2026* (sourced from `cogs/quests.py`, `core/quests/mechanics.py`, `core/quests/views.py`, `core/quests/data.py`, `database/repositories/quests.py`, and CLAUDE.md system notes)
+*Last updated: 2026-06-30*

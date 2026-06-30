@@ -64,4 +64,4 @@ A secondary currency used for rerolling passives. Obtained by dusting unwanted j
 
 **Cut wisely. Unleash chaos.**
 
-*Last updated: May 2026*
+*Last updated: 2026-06-30*

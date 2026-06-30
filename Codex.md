@@ -111,4 +111,4 @@ You receive **no Fragments** if you die or retreat.
 
 **Master the archive. Rewrite your fate.**
 
-*Last updated: May 2026*
+*Last updated: 2026-06-30*

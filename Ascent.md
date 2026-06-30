@@ -74,4 +74,4 @@ You can view your current bonuses and the next Pinnacle floor in the Ascent lobb
 
 **Climb higher.**
 
-*Last updated: May 2026*
+*Last updated: 2026-06-30*

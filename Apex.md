@@ -78,4 +78,4 @@ Apex is one of the primary ways to acquire truly unique, high-impact passives th
 
 **Hunt the apex. Imprint the power. Resonate with victory.**
 
-*Last updated: May 2026* (sourced from `cogs/apex.py`, `core/apex/mechanics.py`, `core/apex/models.py`, `core/apex/data.py`, `core/apex/views/` (lobby, soul stone, combat, imprint, upgrade), `database/repositories/apex.py`, and cross-referenced combat/equipment systems)
+*Last updated: 2026-06-30*

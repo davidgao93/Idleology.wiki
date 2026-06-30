@@ -22,10 +22,14 @@ Idleology is a text-based idle RPG Discord bot.
 cogs/          → Discord command handlers (primarily thin entry points)
 core/          → Game logic, models, UI views, and mechanics
   base_view.py → Base class for most Discord views
-  models.py    → Dataclass wrappers for DB rows + computed properties
+  models.py    → Dataclass wrappers for DB rows (now shim re-exporting from combat/items/etc)
+  images.py    → Centralised CDN image URL registry
+  npc_voices.py → Central NPC quip tables; get_quip(key)
+  util.py
   [module]/    → mechanics, views (or views/), ui builders, data
   items/       → factory + equipment/essence mechanics
-  combat/      → full combat subsystem
+  minigames/   → casino logic/views
+  combat/      → full combat subsystem (calc/turns/mobgen/economy/ui/views/dojo + boundary)
 database/
   __init__.py  → DatabaseManager (includes codes repo)
   repositories/ → all SQL (player_currencies table for most consumables)
@@ -83,4 +87,4 @@ Contributions are welcome.
 
 ---
 
-*Last updated: June 2026 — synced for codes/redeem feature, player_currencies migration, model splits, and recent refactors. Design principles are sound even if the project is mostly vibe-coded.*
+*Last updated: 2026-06-30*

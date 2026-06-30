@@ -65,4 +65,4 @@ Minigames serve as a fun, optional gold sink/source that adds variety and social
 
 **Fortune favors the bold... and the lucky.**
 
-*Last updated: May 2026* (sourced from `core/minigames/logic.py` and `views.py`, `cogs/tavern.py` integration, CLAUDE.md Tavern/Casino section, and quest tick references)
+*Last updated: 2026-06-30*

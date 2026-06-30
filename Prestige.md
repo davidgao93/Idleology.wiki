@@ -85,4 +85,4 @@ Prestige is the ultimate late-game vanity sink and a way to express your charact
 
 **Leave your mark on the world.**
 
-*Last updated: May 2026* (sourced from `cogs/prestige.py`, `database/repositories/prestige.py`, CLAUDE.md Prestige section, and cross-referenced combat/gathering systems)
+*Last updated: 2026-06-30*

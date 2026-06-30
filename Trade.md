@@ -45,4 +45,4 @@ Trade fills the gap between the in-game economy (Black Market, Settlement, drops
 
 **A handshake between adventurers.**
 
-*Last updated: May 2026* (sourced from `cogs/trade.py`, `core/trade/views.py`, `core/trade/logic.py`, CLAUDE.md Trade section, and cross-referenced database/equipment/skills/apex systems)
+*Last updated: 2026-06-30*

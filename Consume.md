@@ -74,4 +74,4 @@ Passives can be upgraded, mutated, or replaced. Mutation is high-risk/high-rewar
 
 **Devour your enemies. Grow stronger.**
 
-*Last updated: May 2026*
+*Last updated: 2026-06-30*

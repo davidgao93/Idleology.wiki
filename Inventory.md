@@ -91,4 +91,4 @@ A late-game tool that lets you **copy stats** from one item to another of the sa
 
 **Your inventory is your power.**
 
-*Last updated: May 2026*
+*Last updated: 2026-06-30*

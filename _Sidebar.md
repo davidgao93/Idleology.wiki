@@ -41,7 +41,3 @@
 ## Reference
 - [[Modifiers|Modifiers]]
 - [[Passives|Passives]]
-
-## For Developers
-- [[Developer Documentation|Developer Documentation]]
-- [[Architecture Overview|Architecture]]

@@ -55,4 +55,4 @@ Events add a light, social layer of random rewards that encourage checking in on
 
 **Stay alert. Fortune (and resources) favor the attentive.**
 
-*Last updated: May 2026* (sourced from `cogs/events.py`, `core/events/views.py`, CLAUDE.md Events section, and integration with skills/curios systems)
+*Last updated: 2026-06-30*

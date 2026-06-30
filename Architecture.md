@@ -92,12 +92,12 @@ When a file grows large or a distinct sub-feature appears, splitting is common.
 ## Combat Architecture
 
 `core/combat/` is broken into focused areas:
-- `calc/` — math for hits, damage, crit, ward, etc.
-- `turns/` — turn engine, player/monster actions, passives, jewels.
+- `calc/` — math for hits, damage, crit, ward, etc. (calcs, hit_calc, damage_calc, ward_system)
+- `turns/` — turn engine, player/monster actions, passives, jewels; includes `boundary.py` for central reset helpers (reset_combat_transients etc.)
 - `mobgen/` — encounters and modifier data.
-- `economy/` — rewards, XP, drops, victory handling.
+- `economy/` — rewards, XP, drops, victory handling (incl. consolation Cosmic Dust, Sanctum conversion).
 - `ui/` — embed builders.
-- `views/` — the many interactive UIs (regular, elemental, dojo, multiple uber variants, warnings...).
+- `views/` — the many interactive UIs (regular CombatView, elemental, lucifer, multiple uber variants, prestige boss harvest, post_combat_view, warnings...).
 - `dojo/` — training dummy support.
 
 ## Major Systems
@@ -136,10 +136,18 @@ When a file grows large or a distinct sub-feature appears, splitting is common.
 
 Reference areas that demonstrate current factoring: `core/inventory/`, `core/combat/`, `core/settlement/`.
 
+**Strict development rules:**
+- All image URLs in `core/images.py` (never hardcode).
+- NPC quips via `core/npc_voices.get_quip(key)`.
+- All views extend `BaseView`.
+- No SQL / game logic in cogs.
+- Use `_processing` guard on mutating buttons.
+- Modifiers via `monster.get_modifier_value` (never hardcoded).
+
 Changes that fit the style of nearby code tend to integrate cleanly.
+
+*Last updated: 2026-06-30*
 
 Test changes by running the bot locally.
 
 See the main [README.md](../README.md) for setup instructions.
-
-*Last updated: June 2026 — synced with currency migration (player_currencies table), new codes repo + /redeem_code, models reorganization (shim + domain splits), settlement view logic refactors, and other June changes. The project follows the layering in spirit.*

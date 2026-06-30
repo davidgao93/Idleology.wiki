@@ -72,4 +72,4 @@ Ideology adds a light social/faction layer that deeply integrates with Settlemen
 
 **Spread the word. Build the future.**
 
-*Last updated: May 2026* (sourced from `cogs/ideology.py`, `database/repositories/social.py`, character registration flows in `core/character/views.py`, Settlement integration in `core/settlement/`, and CLAUDE.md notes on social/ideology data)
+*Last updated: 2026-06-30*

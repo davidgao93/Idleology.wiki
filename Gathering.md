@@ -144,4 +144,4 @@ Gathering is the quiet engine behind Settlement's economy and many late-game loo
 
 **Mine deeper. Cast further. Fell stronger.**
 
-*Last updated: May 2026* (sourced from `cogs/skills.py`, `core/skills/mechanics.py`, `core/skills/mastery.py`, `core/skills/views/*`, `core/delve/mechanics.py`, `docs/design/gathering_mastery.md`, `docs/design/gathering_expansion.md`, database skills repo, and cross-references in settlement/settlement constants, combat, and CLAUDE.md)
+*Last updated: 2026-06-30*

@@ -110,4 +110,4 @@ Alchemy bridges gathering, combat utility, and endgame item economies into a coh
 
 **Transmute. Distill. Empower your potions.**
 
-*Last updated: May 2026* (sourced from `cogs/alchemy.py`, `core/alchemy/mechanics.py`, `core/alchemy/views.py` + sub-views, `database/repositories/alchemy.py`, CLAUDE.md architecture notes, and cross-references in skills/mastery, settlement, and combat systems)
+*Last updated: 2026-06-30*

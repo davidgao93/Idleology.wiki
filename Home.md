@@ -27,4 +27,3 @@ Idleology features rich progression systems, meaningful gear crafting, companion
   - [Trade](./Trade)
   - [Ideology](./Ideology)
 - [Commands Reference](./Commands)
-- [Developer Documentation](./Developer-Documentation) *(for contributors)*

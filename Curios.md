@@ -56,4 +56,4 @@ Curios and Puzzle Boxes serve as a flexible "wildcard" loot layer that smooths o
 
 **Open wisely. The best loot often hides in the unexpected.**
 
-*Last updated: May 2026* (sourced from `cogs/curios.py`, `core/curios/logic.py`, `core/curios/puzzle_box_logic.py`, `core/curios/views.py` + `puzzle_box_views.py`, CLAUDE.md Curios section, and cross-referenced systems like Maw, combat drops, and quests)
+*Last updated: 2026-06-30*

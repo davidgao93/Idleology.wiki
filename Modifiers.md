@@ -123,4 +123,4 @@ Modifiers are what make every combat feel different and force you to adapt your 
 
 **Master the threats. Survive the modifiers.**
 
-*Last updated: May 2026* (sourced from `core/combat/mobgen/modifier_data.py` and `docs/combat_mechanics.md`)
+*Last updated: 2026-06-30*

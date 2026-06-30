@@ -145,4 +145,4 @@ The Settlement is a deep, interconnected city-builder layer that rewards both pa
 
 **Build your ideology's legacy. One turn at a time.**
 
-*Last updated: June 2026* (verified current with plots, meta buildings, Uber Shrine, Black Market tree, Zeal/DT/projects/events/Nursery/Idlem; cross-checked against live `core/settlement/`, AGENTS.md, CLAUDE.md)
+*Last updated: 2026-06-30*

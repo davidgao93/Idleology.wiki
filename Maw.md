@@ -83,4 +83,4 @@ The Maw rewards long-term build investment and consistent participation rather t
 
 **Strike the infinite. Claim your share.**
 
-*Last updated: May 2026* (sourced from `core/maw/mechanics.py`, `core/maw/views.py`, `core/maw/encounter_view.py`, `core/maw/ui.py`, `database/repositories/maw.py`, `cogs/maw.py`, and cross-referenced combat engine / reward systems)
+*Last updated: 2026-06-30*

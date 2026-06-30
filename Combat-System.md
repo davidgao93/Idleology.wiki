@@ -137,6 +137,6 @@ Combat in Idleology rewards preparation, good gear choices, and understanding sy
 
 ---
 
-*Last updated: June 2026 (full accuracy sweep — added stamina system details, jewel/Paradise notes, and current combat flow)*
+*Last updated: 2026-06-30*
 
 **Good luck out there, adventurer.**

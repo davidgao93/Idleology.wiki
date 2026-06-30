@@ -96,4 +96,4 @@ Delve turns Mining from a pure idle activity into a tense, tactical mini-game wi
 
 **Drill deeper. Extract smarter. Bring back the good stuff.**
 
-*Last updated: May 2026* (sourced from `cogs/delve.py`, `core/delve/mechanics.py`, `core/delve/delve_views.py`, `database/repositories/delve.py`, CLAUDE.md Delve section, and cross-references in skills/mechanics.py + gathering mastery)
+*Last updated: 2026-06-30*
