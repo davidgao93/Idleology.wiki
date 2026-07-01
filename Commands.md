@@ -92,6 +92,7 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | `/curios`      | Open curios and puzzle boxes for random rewards  |
 | `/redeem_code` | Redeem admin-issued codes for bundles of currencies/runes/keys/etc. | Ephemeral confirmation |
 | `/trade`       | Send gold or items to another player             |
+| `/nether`      | Nether Market — buy/sell curiosities, browse & plunder targets, mastery tree |
 | `/gamble`      | Casino minigames in the tavern                   |
 | `/poe`         | Path of Exile trivia game (fun)                  |
 

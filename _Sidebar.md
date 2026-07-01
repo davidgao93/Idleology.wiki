@@ -37,6 +37,7 @@
 - [[Events|Events]]
 - [[Minigames|Minigames]]
 - [[Trade|Trade]]
+- [[Nether Market|Nether Market]]
 - [[Ideology|Ideology]]
 
 ## Reference
