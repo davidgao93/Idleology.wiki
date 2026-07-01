@@ -129,6 +129,7 @@ When running the **Codex**, some penalties and bonuses persist between waves (at
 
 ## Want to Go Deeper?
 
+- [[Combat Mechanics|Combat Mechanics]] — Detailed stat accumulation, damage multiplier pools, additive vs multiplicative rules
 - [[Equipment and Upgrades]] — Learn how to make your gear stronger
 - [[Companions and Partners]] — Passive powerhouses
 - Use `/help` and `/mod_details` in Discord for live information
@@ -137,6 +138,6 @@ Combat in Idleology rewards preparation, good gear choices, and understanding sy
 
 ---
 
-*Last updated: 2026-06-30*
+*Last updated: 2026-07-01*
 
 **Good luck out there, adventurer.**

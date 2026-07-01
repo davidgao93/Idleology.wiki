@@ -4,6 +4,8 @@
 
 Use **`/mod_details monster`** in Discord for the complete, up-to-date reference with exact scaling values. This page is a player-friendly overview sourced from the live combat systems.
 
+Many monster modifiers feed into the **damage increased pool** or **more multiplier** layers — see [[Combat Mechanics|Combat Mechanics]] for how monster damage output (and your own) is calculated.
+
 ## Modifier Tiers & Rarity
 
 Modifiers are grouped by how they spawn and how powerful they are:

@@ -6,6 +6,7 @@
 
 ## Core Systems
 - [[Combat System|Combat System]]
+- [[Combat Mechanics|Combat Mechanics]]
 - [[Equipment and Upgrades|Equipment & Upgrades]]
 - [[Companions and Partners|Companions and Partners]]
 - [[Consume System|Consume]]

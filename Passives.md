@@ -8,6 +8,8 @@ There are two main ways players interact with passives:
 
 Passives stack across systems and are a major reason why gear choices, companion investment, and endgame systems feel impactful.
 
+See [[Combat Mechanics|Combat Mechanics]] for how +% / increased stats and damage bonuses accumulate (additive pools) vs true multiplicative "more" effects.
+
 ## Player Passive Allocation
 
 Players earn **passive points** as they level. These are spent in the `/passives` interface (or via the allocation flow in `/allocate_stats` context) to unlock or improve various bonuses.
