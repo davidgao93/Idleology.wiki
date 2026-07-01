@@ -40,7 +40,7 @@ The 9-step "Sage Elixir" style crafting:
 2. For each of 9 steps, select one of three colored reagents (Verdant/Green, Astral/Blue, Crimson/Red).
    - Reagents bias toward value (consistent power), duration, or volatile swings.
    - Each step has a pre-revealed property/event (free steps, lucky/unlucky, guaranteed duration/value, cost reductions, refunds, big swings, etc.).
-3. Events and choices accumulate **duration_mod** and **value_mod**.
+3. Events and choices accumulate modifiers that affect the final duration and power of the passive.
 4. At the end, the passive is finalized with scaled power based on your choices, luck, and accumulated modifiers.
 
 Cosmic Dust is the primary cost. Events can make steps free, lucky, or dramatically better/worse. Higher Alchemy level indirectly helps through better overall economy.

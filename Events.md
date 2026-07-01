@@ -2,7 +2,7 @@
 
 The **Events** system brings occasional server-wide random encounters that reward quick participation. These are opportunistic mini-events (not to be confused with Settlement's internal events).
 
-Admins configure the system with `/setup_events` (requires Administrator permission). This sets the current channel as the spawn location for events.
+Admins configure the system with a setup command (requires Administrator permission). This sets the current channel as the spawn location for events.
 
 ## How Events Work
 
@@ -46,7 +46,7 @@ All skill-based events require the appropriate tool (pickaxe/axe/rod) in your sk
 - Events are opportunistic — keep an eye on the configured channel if you're active in the server.
 - The skill events (Meteorite, Dryad, High Tide) are excellent for topping up resources without using your normal gathering cooldowns or minigames.
 - Leprechaun events are a nice free Curio source.
-- Guild admins: Use `/setup_events` in a visible, non-spammy channel (e.g., #events or #announcements). Only one channel per guild is supported.
+- Guild admins: Use the event setup command in a visible, non-spammy channel (e.g., #events or #announcements). Only one channel per guild is supported.
 - Because the loop is global with a 50% trigger chance, events won't fire every cycle in every guild.
 
 Events add a light, social layer of random rewards that encourage checking in on the server without being a heavy chore.

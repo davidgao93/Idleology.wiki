@@ -4,7 +4,7 @@ The **Minigames** (also called the Casino) are a set of gold-gambling games avai
 
 Access them via `/gamble` (or through the Tavern hub). You bet a chosen amount of gold (minimum varies by game) and play against the house or other mechanics. Winnings can be substantial, but losses are permanent.
 
-All games tie into the broader quest system — net positive winnings tick `casino_win` progress for daily contracts and Horizon paths.
+All games tie into the broader quest system — net positive winnings contribute to quest progress for daily contracts and Horizon paths.
 
 ## Available Games
 
@@ -55,7 +55,7 @@ Pick your champion and watch the drama unfold.
 - Start small to learn the mechanics — the games are fair but variance is high.
 - Blackjack and Roulette have the most "skill" elements (basic strategy for BJ, betting patterns for Roulette).
 - Crash and Horse Racing are pure risk/reward with heavy gambling appeal.
-- Track your net wins for quest progress — big sessions help complete `casino_win` objectives.
+- Track your net wins for quest progress — big sessions help complete casino-related objectives.
 - Never gamble more than you can afford to lose. The house always has an edge over time.
 - Games are available 24/7 in the Tavern and integrate with daily check-ins and other economy sinks.
 

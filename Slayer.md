@@ -90,10 +90,10 @@ In addition to emblems, the Slayer system features a **Mastery Tree** (accessibl
   - Relentless: Flat +250 Slayer XP per kill while a task is active.
 
 - **Hunter** (direct combat power vs. your task species — choice nodes):
-  - Slayer's Edge: Choose +Accuracy, +Crit Chance, or +ATK vs target species.
-  - Hunter's Resolve: Choose +PDR%, +flat FDR, or +DEF vs target species.
-  - Killing Blow: Choose big damage bonus or damage reduction vs target.
-  - Apex Predator: 5% chance to instantly slay non-boss targets on hit, **or** chance for next encounter to spawn a powerful Zenith monster (high stats + guaranteed Imbued Heart drop).
+  - Slayer's Edge: Choose +Accuracy, +Crit Chance, or +Attack vs your current slayer target. These stack additively with your other stats.
+  - Hunter's Resolve: Choose +PDR, +flat FDR, or +Defence vs your current slayer target. The PDR option uses the normal PDR cap (90% with Impregnable, 80% otherwise).
+  - Killing Blow: Choose either a large damage increase vs your target **or** a damage taken reduction vs your target. The damage reduction stacks additively with other reductions like Painkiller and Tenacity (capped at 90% total).
+  - Apex Predator: 5% chance to instantly slay non-boss targets on hit, **or** 5% chance for the next encounter to spawn a powerful Zenith monster (greatly increased stats + guaranteed Imbued Heart).
 
 - **Purveyor** (economy & convenience):
   - Black Contract: Task skips cost 30% fewer Slayer Points.
@@ -137,4 +137,4 @@ Slayer is a steady, combat-native progression path that rewards consistent play 
 
 **Hunt. Upgrade. Dominate.**
 
-*Last updated: June 2026* (updated with Mastery Tree details; sourced from `cogs/slayer.py`, `core/slayer/mechanics.py` (SLAYER_TREE_NODES), `core/slayer/views.py`, `database/repositories/slayer.py`, combat integration, and cross-referenced systems)
+*Last updated: 2026-07-01* (updated with Mastery Tree details; effects described in player-facing terms)

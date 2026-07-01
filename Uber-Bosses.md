@@ -26,7 +26,7 @@ These fights are significantly harder than normal combat or even Ascent/Codex co
 - **Protection**: 60% global damage reduction (Celestial Protection).
 - Rewards focus on **Celestial Engrams** (powerful defensive/utility armor passives like Ghostreaver, Glancing Blows, etc.).
 - Also drops **Celestial Stones** or the **Celestial Shrine Blueprint** (unlocks passive sigil production in Settlement).
-- Uses **blessed_bismuth** as one of the elemental keys in related systems.
+- Uses special elemental materials as keys in related systems.
 
 ### 🔥 Lucifer, Infernal Sovereign
 - **Protection**: 60% global damage reduction (Infernal Protection).
@@ -75,8 +75,8 @@ These are endgame-defining and why most players farm Uber content.
 Unlocking a blueprint in Settlement allows construction of the corresponding **Sigil Shrine** (or the consolidated Uber Shrine). Workers assigned to these shrines generate the relevant sigils over time (Development Turns). Later buildings (Shrine Garden, Grand Cathedral, etc.) improve output and worker caps.
 
 ### Other Drops
-- **Elemental Materials** (blessed_bismuth, sparkling_sprig, capricious_carp): Used in certain crafting or special encounters.
-- **Paradise Jewels**: Contributes to Jewel of Paradise progression.
+- **Elemental Materials**: Used in certain crafting or special encounters.
+- **Paradise Jewels**: Contributes to your Jewel of Paradise progression.
 - **Curios / Puzzle Boxes**: Especially from Evelynn.
 - **Mirage Runes**: Game-changing for gear optimization (Imperfect destroys the source item; Perfected preserves it).
 - Double XP and Gold on victory, plus curios scaled by damage contribution.
@@ -112,7 +112,7 @@ You lose a portion of your current XP (significant at high levels). No engrams o
 
 - [[Equipment & Upgrades|Equipment & Upgrades]] — Where you actually spend engrams (Infernal, Celestial, Void).
 - [[Companions and Partners|Companions and Partners]] — Gemini engrams for awakening + Boss Dispatch / Boss Parties for sigils.
-- [[Paradise|Paradise]] — Corruption engrams and paradise_jewels from Evelynn.
+- [[Paradise|Paradise]] — Corruption engrams and jewels from Evelynn.
 - [[Settlement|Settlement]] — Sigil shrines unlocked by blueprints (major long-term goal).
 - [[Consume|Consume]] & Hematurgy — Essential survivability for the high-damage, true-damage, and ward-drain mechanics.
 - [[Commands|Commands]] — `/uber`, `/partner` (dispatch), `/settlement`.

@@ -56,7 +56,7 @@ Ward is a temporary damage-absorbing layer that sits **above** your HP.
 
 There are two main types:
 
-- **PDR (Percent Damage Reduction)**: Reduces a percentage of incoming damage. Hard capped at 80% (or 90% with the Impregnable armor passive).
+- **PDR (Percent Damage Reduction)**: Reduces a percentage of incoming damage. Hard capped at 80% (or 90% with the Impregnable armor passive). The PDR bonus from the Hunter's Resolve choice in the Slayer Mastery Tree (vs your current task) uses the same cap.
 - **FDR (Flat Damage Reduction)**: Subtracts a flat amount of damage from every hit. Very strong against weaker monsters.
 
 Both are important. Good gear and companions will give you a mix of both.
@@ -138,6 +138,6 @@ Combat in Idleology rewards preparation, good gear choices, and understanding sy
 
 ---
 
-*Last updated: 2026-07-01*
+*Last updated: 2026-07-01* (PDR cap + Slayer notes)
 
 **Good luck out there, adventurer.**
