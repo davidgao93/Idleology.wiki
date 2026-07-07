@@ -11,7 +11,7 @@ See the [Architecture Overview](Architecture) page for the detailed structural d
 Idleology is a text-based idle RPG Discord bot.
 
 - **Runtime**: Python 3.11.5+
-- **Discord library**: discord.py
+- **Discord library**: discord.py==2.7.1 (LayoutView/Components V2 support)
 - **Database**: SQLite via aiosqlite (`database/schema.sql`)
 - **Game data**: CSV/JSON/TXT files in `assets/` (monsters, items, exp tables, partners, etc.)
 - **Current version**: See `UPDATES.md` and `README.md`
@@ -54,10 +54,10 @@ Full details are on the [Architecture Overview](Architecture) page (layers, Base
 
 ## Common Patterns (Summary)
 
-- Views generally extend `BaseView` (supports parent= chaining and auto cleanup).
+- Views generally extend `BaseView` (classic) or `BaseLayoutView` (Components V2 / layout UIs; supports parent= chaining, central guards, and auto cleanup).
 - `bot.database.<repo>` for data access; commit after writes.
 - Child views inherit context via `parent`.
-- Guard mutating buttons with a `_processing` flag.
+- Guard mutating buttons via the central re-entry logic in Base*View (manual `_processing` only for concurrent_dispatch views).
 - Use `state_manager` around interactive sessions.
 - Look at `core/inventory/`, `core/settlement/`, and `core/combat/` for how larger features are organized.
 
@@ -66,7 +66,7 @@ Full details are on the [Architecture Overview](Architecture) page (layers, Base
 Typical steps:
 1. Schema + repository methods if needed.
 2. Models and pure logic in core.
-3. UI views + stateless builders.
+3. UI views (extend BaseView or BaseLayoutView) + stateless builders.
 4. Thin entry in a cog.
 5. Wire state management and assets as appropriate.
 
@@ -87,4 +87,4 @@ Contributions are welcome.
 
 ---
 
-*Last updated: 2026-06-30*
+*Last updated: 2026-07-07 (discord.py==2.7.1 + LayoutView/BaseLayoutView notes)*
