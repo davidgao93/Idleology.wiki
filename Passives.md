@@ -75,7 +75,7 @@ Essences are managed in inventory and provide the "essence bonus" layer on top o
 Companions provide strong passive stat bonuses (Attack %, Defence %, Hit, Crit, Ward gen, Rarity, Damage Reduction, etc.).
 
 - Tiers 1–5.
-- **Awakening** via Gemini Engram adds a second "Balanced Passive" of a different type, massively increasing value.
+- **Awakening** via Bound Engram adds a second "Balanced Passive" of a different type, massively increasing value.
 - Higher level companions give stronger effects.
 - Active companions also generate passive loot over time.
 - **Companion Mastery** (✨ button in `/companions`) scales passive values (Bonded branch) and massively boosts loot (Forager's Pack / Loot Affinity branches). Kinship Points come from overflow companion XP.

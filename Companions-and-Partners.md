@@ -24,7 +24,7 @@ Every companion has a **primary passive** that grants bonuses such as:
 **Tiers** go from 1 to 5. Higher tiers = stronger effects.
 
 ### Awakening (Balanced Passive)
-Using a **Gemini Engram**, you can awaken a companion. This grants them a **secondary Balanced Passive** of a different type. This significantly increases their value.
+Using a **Bound Engram**, you can awaken a companion. This grants them a **secondary Balanced Passive** of a different type. This significantly increases their value.
 
 ### Active Companions & Passive Loot
 You can set companions as **Active**. While active, they will periodically bring back resources every hour:

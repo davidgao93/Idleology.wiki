@@ -16,7 +16,7 @@ These fights are significantly harder than normal combat or even Ascent/Codex co
 |-----------------------|-------|-----------|-------------------------|------------------------|
 | Aphrodite            | 🌌    | 20        | Celestial Sigils        | Celestial / Armor      |
 | Lucifer              | 🔥    | 30        | Infernal Sigils         | Infernal / Weapons     |
-| Gemini (Castor & Pollux) | ♊ | 40     | Gemini Sigils           | Balance / Companions   |
+| Gemini (Castor & Pollux) | ♊ | 40     | Bound Sigils            | Balance / Companions   |
 | NEET                 | ⬛    | 50        | Void Shards / Sigils    | Void / Accessories     |
 | Evelynn              | ☠️    | 100       | Sigils of Corruption    | Primordial Corruption  |
 
@@ -35,9 +35,9 @@ These fights are significantly harder than normal combat or even Ascent/Codex co
 - Drops **Infernal Cinders** or **Infernal Forge Blueprint**.
 - Victory triggers a special **Infernal Contract** — a choice that can grant a permanent **corrupted essence** (powerful but locked to one gear piece).
 
-### ♊ Castor & Pollux, Bound Sovereigns (Gemini)
+### ♊ Gemini, Bound Sovereigns (Castor & Pollux)
 - **Protection**: 60% global damage reduction (Balanced Protection).
-- Rewards **Gemini Engrams** — used to **Awaken** companions, granting them a powerful secondary Balanced passive.
+- Rewards **Bound Engrams** — used to **Awaken** companions, granting them a powerful secondary Balanced passive.
 - Drops **Bound Crystals** or the **Twin Shrine Blueprint**.
 - Strong synergy with the companion system.
 
@@ -55,7 +55,7 @@ These fights are significantly harder than normal combat or even Ascent/Codex co
   - Carries **every common and rare modifier at maximum tier**.
 - **Guaranteed rewards** on victory: 1 **Curio Puzzle Box**.
 - Rare drops: **Rune of Mirage (Imperfect)** or **(Perfected)** — powerful late-game tools for transferring stats between same-type items (while preserving passives/essences on the target).
-- Also grants **Corruption Engrams** (tied to Paradise jewels) and the **Shrine of Corruption Blueprint**.
+- Also grants **Corruption Engrams** (tied to Paradise jewels), **Corrupted Core** (Settlement statue upgrade material), and the **Shrine of Corruption Blueprint**.
 - Highest risk / highest reward encounter.
 
 ## Major Rewards
@@ -66,7 +66,7 @@ Engrams are consumed in your inventory upgrade screens to apply or reroll extrem
 - **Celestial Engram** → Armor (Celestial passives)
 - **Infernal Engram** → Weapon (Infernal passives)
 - **Void Engram** → Accessory (Void passives)
-- **Gemini Engram** → Companion awakening (secondary Balanced passive)
+- **Bound Engram** → Companion awakening (secondary Balanced passive)
 - **Corruption Engram** → Paradise jewel progression
 
 These are endgame-defining and why most players farm Uber content.
@@ -111,7 +111,7 @@ You lose a portion of your current XP (significant at high levels). No engrams o
 ## Related Systems
 
 - [[Equipment & Upgrades|Equipment & Upgrades]] — Where you actually spend engrams (Infernal, Celestial, Void).
-- [[Companions and Partners|Companions and Partners]] — Gemini engrams for awakening + Boss Dispatch / Boss Parties for sigils.
+- [[Companions and Partners|Companions and Partners]] — Bound engrams for awakening + Boss Dispatch / Boss Parties for sigils.
 - [[Paradise|Paradise]] — Corruption engrams and jewels from Evelynn.
 - [[Settlement|Settlement]] — Sigil shrines unlocked by blueprints (major long-term goal).
 - [[Consume|Consume]] & Hematurgy — Essential survivability for the high-damage, true-damage, and ward-drain mechanics.
