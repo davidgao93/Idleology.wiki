@@ -3,8 +3,7 @@
 **Delve** is the high-risk, high-reward active mining mini-game tied to your Mining skill. Instead of passive hourly ticks, you pay a permit and personally lead a deep-earth expedition, managing fuel, stability, and procedural hazards for premium ores, Obsidian Shards, and curios.
 
 Access via:
-- `/delve` — Start an expedition.
-- `/delve_shop` (or the upgrade button in the gather hub) — Spend shards on permanent upgrades.
+- `/delve` — Start an expedition. The Workshop (spend shards on permanent upgrades) is reached from the upgrade button within this flow.
 
 ## Entry Requirements & Cost
 
@@ -64,7 +63,7 @@ Delve has its own separate leveling system (independent of character level or Mi
 
 **Obsidian Shards** are the upgrade currency:
 - Found in deep runs (depth > 15 has increasing chance) or Ore Veins.
-- Spent in the Delve Workshop (/delve_shop) to permanently raise:
+- Spent in the Delve Workshop (accessed from `/delve`) to permanently raise:
   - Fuel Level
   - Structure Level (reinforce)
   - Sensor Level (survey)
