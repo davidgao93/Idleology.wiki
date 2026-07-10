@@ -43,7 +43,7 @@ Every chapter applies a powerful **Signature Modifier** that affects the entire 
 | Apex Convergence     | Convergence                         | -30% ATK, -30% DEF, Ward disabled |
 | The Eternal Archive  | Erased                              | -50% ATK and -50% DEF |
 
-Some corrupted helmet essences (Aphrodite) can grant **ward immunity** against signature effects that disable ward.
+The corrupted helmet essence (Aphrodite, Ward Failsafe) converts Ward lost to a "Ward disabled" signature effect into an equal amount of DEF for the rest of the chapter, instead of losing it outright.
 
 ## Respite Boons
 

@@ -63,7 +63,7 @@ Helmet: Juggernaut, Insight, Volatile, Divine, Frenzy, Leeching, Thorns, Ghosted
 **Essences** (normal + corrupted from Uber content):
 - Normal essences provide flat or % stats (Power, Protection, Insight, etc.).
 - **Corrupted Essences** (Aphrodite, Lucifer, Gemini, NEET — permanent and powerful, applied to one piece):
-  - Aphrodite (glove/boot/helmet): Ward interactions, lucky drops, ward immunity to modifiers.
+  - Aphrodite (glove/boot/helmet): Ward interactions, lucky drops, Ward Failsafe (converts disabled/reduced Ward into DEF).
   - Lucifer: Ward-to-damage, gold from modifiers, PDR on ward break.
   - Gemini: Extra strike on crit, pet drops, damage split.
   - NEET: Accuracy 0 (intentional drawback?), double resources on victory.

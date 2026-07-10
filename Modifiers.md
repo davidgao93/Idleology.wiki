@@ -99,7 +99,7 @@ These are why Uber bosses feel like massive power checks.
 
 ## Codex Signature Modifiers
 
-In the **Codex**, every chapter applies a persistent **Signature Modifier** to the entire run (see [[Codex|Codex]] page for the full list). These are often stronger or more restrictive versions (e.g. −30% ATK, Ward disabled, −40% Max HP, etc.). Boons and certain corrupted essences (Aphrodite) can help nullify or mitigate them.
+In the **Codex**, every chapter applies a persistent **Signature Modifier** to the entire run (see [[Codex|Codex]] page for the full list). These are often stronger or more restrictive versions (e.g. −30% ATK, Ward disabled, −40% Max HP, etc.). Boons and certain corrupted essences (Aphrodite's Ward Failsafe converts disabled/reduced Ward into DEF) can help nullify or mitigate them.
 
 ## Tips for Dealing with Modifiers
 
