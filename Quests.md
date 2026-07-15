@@ -52,7 +52,7 @@ The **Token Shop** (accessed via the quest interface) offers:
 
 **Permanent Perks** (one-time unlocks):
 - Enrichment (50 tokens): +50% gold from all quest turn-ins.
-- Prospector's License (50 tokens): Free gathering materials cache on every quest turn-in.
+- Bountiful Quests (50 tokens): Free mining, woodcutting, or fishing materials cache on every quest turn-in.
 - Quest Veteran (75 tokens): +1 bonus token on every quest completion.
 - Contract Extension (200 tokens): Permanently unlock a 4th daily contract slot.
 
