@@ -13,20 +13,23 @@ You can open your inventory with the command:
 The inventory is split into two main views:
 
 - **List View** — Shows all your items in a paginated list (default view)
-- **Gear View** — Unified tabbed view focused on your six equipped slots (`/gear`)
+- **Gear View** — Unified tabbed view of equipped slots (`/gear`), including the Rite **Artefact** tab
 
 ### Item Slots
 
-There are six equipment types:
+There are six normal equipment types, plus a seventh endgame slot:
 
 | Slot       | Emoji | Command Shortcut     |
 |------------|-------|----------------------|
 | Weapon     | ⚔️    | `/weapons`           |
 | Armor      | 🛡️    | `/armor`             |
-| Helmet     | 🎩    | `/helmet`            |
+| Helmet     | 🎩    | `/helmets`           |
 | Glove      | 🧤    | `/gloves`            |
 | Boot       | 👢    | `/boots`             |
 | Accessory  | 📿    | `/accessory`         |
+| Artefact   | —     | `/gear` → Artefact   |
+
+**Artefacts** drop from the [[Rite of Convergence|Rite of Convergence]]. They are not part of loadouts; inventory cap is 60; only one can be equipped at a time.
 
 ## Core Features
 

@@ -26,27 +26,27 @@ It is one of the main endgame progression systems alongside Codex and Uber bosse
 
 Reaching certain floors grants **permanent stat bonuses** that apply to all your gameplay (combat, Codex, etc.). These are one-time unlocks.
 
-| Floor | Reward |
-|-------|--------|
-| 25    | +5% ATK / +5% DEF |
-| 50    | +1 Crit Chance / +1 Hit Chance |
-| 75    | +5% ATK / +5% DEF |
-| 100   | +50 Max HP |
-| 125   | +1 Crit / +1 Hit |
-| 150   | +1 PDR / +10 FDR |
-| 175   | +10% ATK / +10% DEF |
-| 200   | +50 Max HP |
-| 225   | +1 Crit / +1 Hit |
-| 250   | +1 PDR / +10 FDR |
-| 275   | +10% ATK / +10% DEF |
-| 300   | +50 Max HP |
-| 350   | +50 Max HP |
-| 400   | +50 Max HP |
-| 500   | +1 Crit / +1 Hit |
-| 600   | +1 Crit / +1 Hit |
-| 666   | +20% ATK / +20% DEF |
+| Floor | Stat reward | Inner Sanctum Points |
+|-------|-------------|----------------------|
+| 25    | +5% ATK / +5% DEF | — |
+| 50    | +1 Crit Chance / +1 Hit Chance | — |
+| 75    | +5% ATK / +5% DEF | — |
+| 100   | +50 Max HP | **+25 ISP** |
+| 125   | +1 Crit / +1 Hit | — |
+| 150   | +1 PDR / +10 FDR | — |
+| 175   | +10% ATK / +10% DEF | — |
+| 200   | +50 Max HP | — |
+| 225   | +1 Crit / +1 Hit | — |
+| 250   | +1 PDR / +10 FDR | **+10 ISP** |
+| 275   | +10% ATK / +10% DEF | — |
+| 300   | +50 Max HP | — |
+| 350   | +50 Max HP | — |
+| 400   | +50 Max HP | — |
+| 500   | +1 Crit / +1 Hit | **+10 ISP** |
+| 600   | +1 Crit / +1 Hit | — |
+| 666   | +20% ATK / +20% DEF | **+5 ISP** |
 
-You can view your current bonuses and the next Pinnacle floor in the Ascent lobby.
+You can view your current bonuses and the next Pinnacle floor in the Ascent lobby. ISP feeds the [[Inner Sanctum|Inner Sanctum]] tree.
 
 ## Rewards & Milestones
 
@@ -74,4 +74,4 @@ You can view your current bonuses and the next Pinnacle floor in the Ascent lobb
 
 **Climb higher.**
 
-*Last updated: 2026-06-30*
+*Last updated: 2026-07-16* (Inner Sanctum Point pinnacle rewards)

@@ -127,7 +127,7 @@ Here are the most important commands grouped by category:
 - **Claim `/checkin`** every day for free resources.
 - **Experiment with companions** — they provide strong passive bonuses.
 - Save your gold early on. Good gear and upgrades are expensive.
-- At **level 70** Uber unlocks; **level 90** Apex; **level 100** brings Ascent, Codex, and more endgame.
+- At **level 25** the [[Inner Sanctum|Inner Sanctum]] opens; **level 70** Uber; **level 90** Apex; **level 100** brings Ascent, Rite keys, and the [[Rite of Convergence|Rite of Convergence]].
 
 ## Where to Go Next
 

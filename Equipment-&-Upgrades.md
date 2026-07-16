@@ -10,6 +10,8 @@ There are six equipment slots:
 - **Boot**
 - **Helmet**
 
+Endgame adds a seventh combat slot — the **Artefact** — earned only from the [[Rite of Convergence|Rite of Convergence]]. Artefacts are managed under `/gear` (Artefact tab), do not use normal upgrade paths, and are not included in loadouts.
+
 ## Upgrade Philosophy
 
 Most upgrades follow a similar pattern:

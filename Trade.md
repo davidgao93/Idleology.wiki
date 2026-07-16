@@ -19,7 +19,8 @@ Access with `/trade @player`. You initiate the trade; the target receives a conf
    - **Equipment**: Select a slot (Weapon, Armor, Accessory, Gloves, Boots, Helmet) and pick a specific item from your inventory (unequipped items only in the list).
    - **Resources & Keys**: Categorized select for:
      - Keys & Curios (boss keys, curios, etc.)
-     - Runes (Refinement, Potential, Shatter, Imbue)
+     - **Rite Keys** (all five Rite of Convergence entry keys — fully tradeable)
+     - Runes (Refinement, Potential, Shatter, Imbue, Regret)
      - Mining Materials (Iron Ore, Coal, Gold Ore, Platinum Ore)
      - Woodcutting Materials (various logs)
      - Fishing Materials (various bones)
@@ -34,7 +35,7 @@ Trades are one-way from initiator to recipient in the current implementation —
 ## Tips
 
 - Use trade for gifting friends, settling debts, or moving resources between alts on the same server.
-- High-value items (Pinnacle Keys, Antique Tomes, good gear) are commonly traded this way.
+- High-value items (Pinnacle Keys, Antique Tomes, Rite Keys, good gear) are commonly traded this way.
 - Always double-check the confirmation screen — transfers are final.
 - The system supports a wide variety of resources, making it useful for helping newer players or consolidating materials for crafting/Settlement.
 - Because it requires the target to be online and responsive, it's best for planned exchanges rather than blind gifting.

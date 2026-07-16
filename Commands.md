@@ -30,18 +30,21 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | `/ideology`        | View server ideologies                           | —                   |
 | `/propagate`       | Spread your ideology                             | —                   |
 | `/prestige`        | Prestige hub: cosmetics, titles, flairs, avatars, monuments | Endgame cosmetic system |
+| `/hallofirsts`     | Bot-wide firsts hall (who claimed each legend)   | Read-only           |
 
 ## Combat & Endgame
 
 | Command     | Description                                      | Unlock          |
 |-------------|--------------------------------------------------|-----------------|
 | `/combat`   | Core turn-based monster fights (every ~10 min)   | —               |
+| `/inner_sanctum` | Permanent combat mastery tree (Vice / Recovery / Deicide) | Level 25+ |
 | `/ascent`   | Tower of Ascension (endless floors + permanent bonuses) | Level 100+ |
 | `/codex`    | Wave-based challenge with chapters, boons, and tomes | Level 80+ (Antique Tome) |
 | `/uber`     | Challenge Uber bosses for engrams and rare materials | Level 70+      |
 | `/maw`      | Weekly world boss (Maw of Infinity)              | —               |
 | `/apex`     | Apex Hunt lobby (dangerous zones, soul stones, imprints) | Level 90+ |
 | `/soul`     | Direct access to your Soul Stone (Apex imprints) | Level 90+      |
+| `/rite`     | The Rite of Convergence — ultimate endgame raid (5 keys) | Level 100+ (keys) |
 | `/duel`     | PvP gold duel against another player             | —               |
 | `/dojo`     | Risk-free training dummy for build testing and DPS | —            |
 
@@ -50,7 +53,7 @@ Use the in-game `/help` command at any time for the latest categorized list. Thi
 | Command       | Description                                      |
 |---------------|--------------------------------------------------|
 | `/inventory`  | Full inventory (list view + mass discard)        |
-| `/gear`       | Unified tabbed view of all 6 equipped slots      |
+| `/gear`       | Unified tabbed view of all gear slots (6 equipment + Artefact) |
 | `/weapons`    | Manage weapons (forge, refine, voidforge, engrams) |
 | `/armor`      | Manage armor (temper, reinforce, imbue, engrams) |
 | `/accessory`  | Manage accessories (potential, void engrams)     |
@@ -118,18 +121,18 @@ Use it constantly while learning gear, planning builds, or pushing endgame.
 - Almost every command opens an interactive view — explore the buttons!
 - Many systems have **maxx / auto** buttons for repetitive actions once you have resources.
 - Cooldowns are per-command and shown clearly with `/cooldowns`.
-- Level gates exist for Ascent (100), Codex (~80), Apex (90), Uber (70), Hematurgy/Hatchery (50), etc.
+- Level gates exist for Inner Sanctum (25/75), Ascent (100), Codex (~80), Apex (90), Uber (70), Hematurgy/Hatchery (50), Rite keys (100+), etc.
 - Use `/rest` liberally early on instead of burning potions.
 
 ## Where to Go Next
 
 - New player? Start with [[Getting Started|Getting Started]]
 - Core loop: [[Combat System|Combat System]] and [[Equipment & Upgrades|Equipment & Upgrades]]
-- Deep systems: [[Companions and Partners|Companions and Partners]], [[Consume|Consume]], [[Paradise|Paradise]]
-- Endgame: [[Ascent|Ascent]], [[Codex|Codex]], [[Uber Bosses|Uber Bosses]], [[Maw|Maw]]
+- Deep systems: [[Companions and Partners|Companions and Partners]], [[Consume|Consume]], [[Paradise|Paradise]], [[Inner Sanctum|Inner Sanctum]]
+- Endgame: [[Ascent|Ascent]], [[Codex|Codex]], [[Uber Bosses|Uber Bosses]], [[Maw|Maw]], [[Rite of Convergence|Rite of Convergence]]
 
 ---
 
 **The full command surface lives in Discord — use `/help` and `/mod_details` in-game for the most up-to-date details.**
 
-*Last updated: June 2026* (added /redeem_code and owner create_code from new codes system; cross-checked recent cogs)
+*Last updated: 2026-07-16* (Inner Sanctum, Rite of Convergence, Hall of Firsts)

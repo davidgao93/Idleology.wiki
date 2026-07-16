@@ -23,6 +23,8 @@
 - [[Apex|Apex]]
 - [[Prestige|Prestige]]
 - [[Journey|Journey]]
+- [[Inner Sanctum|Inner Sanctum]]
+- [[Rite of Convergence|Rite of Convergence]]
 
 ## Skills
 - [[Settlement|Settlement]]
@@ -39,6 +41,7 @@
 - [[Trade|Trade]]
 - [[Nether Market|Nether Market]]
 - [[Ideology|Ideology]]
+- [[Hall of Firsts|Hall of Firsts]]
 
 ## Reference
 - [[Modifiers|Modifiers]]

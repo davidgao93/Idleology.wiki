@@ -22,16 +22,17 @@ Your current level is always shown in the footer of the embeds.
 | Level | Title                  | Reward                                      | Systems Unlocked                          | New Commands                  |
 |-------|------------------------|---------------------------------------------|-------------------------------------------|-------------------------------|
 | 1     | The Beginning         | Adventurer's Blade (starter weapon) + 20 Potions | Combat, Gathering, Daily Quests, Slayer, Tavern Gambling, Equipment | /combat, /gather, /fish, /chop, /gamble, /gear, /weapons, /armor, /quests |
+| 5     | First Steps           | 2 Curios + 10,000 Gold                      | Early loot & gold cushion                 | —                             |
 | 10    | New Connections       | 10 Guild Tickets                            | Partner Guild, Trade, Settlement          | /partner, /trade, /settlement |
-| 20    | The Infinite Maw      | 3 Curios + 50,000 Gold                      | Maw of Infinity, early Uber (Aphrodite)   | /maw, /uber                   |
-| 30    | Essence & Alchemy     | 3 Essences of Power + 100,000 Gold          | Calcified Monsters, Alchemy, Lucifer Gate | /consume, /gear, /alchemy     |
-| 40    | Bonds & Balance       | 3 Random Boss Keys + 150,000 Gold           | Companion System, Gemini Gate             | /companions                   |
-| 50    | Blood and Void        | 1 Void Key + 200,000 Gold                   | Hematurgy, NEET Gate, Voidforge           | /hematurgy                    |
-| 60    | Elemental Forces      | 1 Capricious Carp + 1 Sparkling Sprig + 1 Blessed Bismuth | Elemental of Elements encounter       | /gather, /fish, /chop         |
-| 70    | Veteran's Cache       | 500,000 Gold + 2–4 Random Runes             | Uber lobby / encounters                   | /uber                         |
+| 20    | The Infinite Maw      | 3 Curios + 50,000 Gold                      | Maw of Infinity, Aphrodite boss door      | /maw, /leaderboard            |
+| 30    | Essence & Alchemy     | 3 Essences of Power + 100,000 Gold          | Calcified Monsters, Alchemy, Lucifer, **Inner Sanctum** (Vice/Recovery) | /alchemy, /gear, /inner_sanctum |
+| 40    | Bonds & Balance       | 3 Random Boss Keys + 150,000 Gold           | Companions, Gemini, Loadouts, Hall of Firsts | /companions, /loadouts, /hallofirsts |
+| 50    | Blood and Void        | 1 Void Key + 200,000 Gold                   | Hematurgy, Hatchery, NEET Gate, Voidforge | /hematurgy, /hatchery         |
+| 60    | Elemental Forces      | 1 Capricious Carp + 1 Sparkling Sprig + 1 Blessed Bismuth | Elemental of Elements, Dojo, Settings | /dojo, /player_settings       |
+| 70    | The Arbiter's Trial   | 500,000 Gold + 2–4 Random Runes + 1 Random Uber Sigil | Uber Encounters, Corrupted Monsters, Paradise | /uber, /paradise          |
 | 80    | The Codex             | 1 Antique Tome                              | Codex (wave survival)                     | /codex                        |
-| 90    | The Edge of Everything| 500,000 Gold                                | Apex Hunts, Soul System                   | /apex, /soul                  |
-| 100   | Pinnacle              | 1 Pinnacle Key                              | Corrupted Monsters, Ascent Mode, Evelynn Gate | /ascent                    |
+| 90    | Monster Safari        | 500,000 Gold                                | Apex Hunts, Soul System                   | /apex, /soul                  |
+| 100   | Pinnacle              | 1 Pinnacle Key                              | Ascent, Prestige spend power, **Rite of Convergence** | /ascent, /prestige, /rite |
 
 ## Claiming Rewards
 
@@ -45,11 +46,12 @@ Rewards are permanent and cannot be claimed again on the same character.
 
 ## Tips
 
-- Check `/journey` regularly after big level-ups — many milestones unlock entire new gameplay loops (e.g., Settlement at 10, Uber at 70, Codex at 80, Apex at 90).
+- Check `/journey` regularly after big level-ups — many milestones unlock entire new gameplay loops (e.g., Settlement at 10, Inner Sanctum at 25/30, Uber at 70, Codex at 80, Apex at 90, Rite at 100).
 - Early milestones are especially valuable for new players (starter gear, tickets, curios, keys).
 - Later milestones focus on high-value endgame currencies (tomes, pinnacle keys, elemental materials).
 - The systems unlocked column is a great quick reference for what becomes available at each tier.
 - Rewards like the starter weapon and initial potions are given automatically at level 1, so you have something to start with even on a fresh character.
+- At level 25 the [[Inner Sanctum|Inner Sanctum]] awakens with a lump of Inner Sanctum Points even if you claim the level-30 Journey reward later.
 
 Journey is a "set it and forget it" progression tracker that rewards consistent play with both immediate power and long-term access to the game's deeper systems.
 
@@ -57,4 +59,4 @@ Journey is a "set it and forget it" progression tracker that rewards consistent 
 
 **Every level is a step on the path.**
 
-*Last updated: June 2026* (uber lobby now at 70 per recent move)
+*Last updated: 2026-07-16* (Inner Sanctum, Rite, Hall of Firsts, milestone accuracy)
