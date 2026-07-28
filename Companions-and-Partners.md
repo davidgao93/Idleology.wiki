@@ -36,18 +36,30 @@ You can set companions as **Active**. While active, they will periodically bring
 
 You can claim rewards using the companion menu. Rewards accumulate up to a cap (roughly 48 hours).
 
-### Leveling Companions
-Feed companions items to gain XP. Higher-level companions provide stronger passives and better passive loot.
+### Leveling Companions & the Companion XP Pool
+Companions gain XP from a shared **Companion XP pool** (not auto-applied on discard). Higher-level companions provide stronger passives and better passive loot.
+
+**Sources of pool XP:**
+- **Discarding gear** (single or mass discard) — feed value is added to the pool
+- **Companion Ranch** cookies from Settlement
+- **Releasing** a companion — refunds a flat **2,000 XP** into the pool (instead of auto-splitting to actives)
+- Feeding items / other companion XP sources that credit the pool
+
+**Spending the pool** (from `/companions`):
+- **Distribute to actives** — splits pool XP across active companions that are still below max level
+- **Convert to Kinship Points** — overflow/spare XP → KP for Mastery
+- **Rune of Partnership** — convert large amounts of XP into Partnership runes (once companions/Forged Bonds are maxed)
 
 - Max Level: **100**
-- Feeding higher-quality or upgraded items gives more XP.
+- Higher-quality or upgraded discarded items contribute more XP to the pool
 
 ### Companion Mastery
 Companions have a dedicated long-term **Mastery** progression system, accessed with the **✨ Mastery** button in the `/companions` hub (unlocks as you gain companions).
 
 **Kinship Points (KP)** are the currency:
-- Earned from overflow XP when leveling companions (50 overflow XP = 1 KP).
+- Earned from overflow XP when leveling companions (50 overflow XP = 1 KP), or by converting pool XP.
 - Permanent investment (with a reset option using resources).
+- Once the Forged Bonds tree is fully unlocked, leftover KP can be **spent 1-for-1 on companion loot rolls** (same weighted table and Mastery loot bonuses as passive collection).
 
 **Three mastery branches**:
 
@@ -133,8 +145,8 @@ Reaching 100 affinity fully unlocks a partner’s alternate portrait.
 ## Recommendations
 
 - **Early game**: Focus on getting a few good companions active for passive income and stat bonuses.
-- **Mid game**: Start pulling partners and building a small roster. Begin investing companion overflow XP into Mastery (Forager or Bonded branches are strong early).
-- **Late game**: Prioritize 6★ partners with strong signature skills and good combat/dispatch synergy. Max out Companion Mastery branches for massive passive loot and stat scaling.
+- **Mid game**: Start pulling partners and building a small roster. Dump discard XP into the Companion XP pool, distribute to actives you care about, and convert overflow into Mastery KP (Forager or Bonded branches are strong early).
+- **Late game**: Prioritize 6★ partners with strong signature skills and good combat/dispatch synergy. Max out Companion Mastery branches for massive passive loot and stat scaling; spend surplus KP on loot rolls once nodes are done.
 - Use the in-game menus to manage both systems — they have detailed views for skills, dispatch timers, affinity, and the Companion Mastery tree.
 
 Both systems are designed to reward long-term investment and smart team building.
@@ -142,3 +154,5 @@ Both systems are designed to reward long-term investment and smart team building
 ---
 
 **Your allies are just as important as your gear.**
+
+*Last updated: 2026-07-28* (Companion XP pool, release XP refund, KP loot spending)

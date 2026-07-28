@@ -60,7 +60,7 @@ Buildings are constructed on plots using gold + timber/stone (and special materi
 **Generators** (produce resources):
 - Logging Camp, Quarry (timber/stone).
 - Market (gold).
-- Companion Ranch (companion XP cookies).
+- Companion Ranch (companion XP cookies → Companion XP pool; claim/distribute from `/companions`).
 - War Camp (combat stamina).
 
 **Converters** (refine inputs; higher tiers unlock better materials and run all unlocked tiers simultaneously):

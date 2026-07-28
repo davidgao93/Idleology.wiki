@@ -4,9 +4,12 @@ Combat is the heart of **Idleology**. Every fight is a turn-based encounter wher
 
 You fight using `/combat`. The system uses **stamina** (up to 10):
 - With stamina remaining: instant fight, consume 1 stamina.
-- At 0 stamina: 10-minute cooldown (reduced by Speedster passive on boots or Soul Stone imprint, min 10s).
+- At 0 stamina: fixed **10-minute cooldown** (not reduced by gear; only Inner Sanctum Recovery trade-offs can lengthen it slightly).
 
-War Camp (Settlement) can generate extra combat stamina.
+**Ways to gain extra stamina:**
+- Natural regeneration over time
+- **War Camp** (Settlement building)
+- **Speedster** boot passive or Soul Stone imprint — on normal combat victory, chance to refund +1 stamina (capped at 10). Boots: `3% × passive level` (up to 18% at max). Soul Stone: 3.6% / 7.2% / 10.8% / 14.4% / 18.0% by tier. Boot takes priority if both are present. Does **not** proc in Ascent, Uber, or Codex.
 
 ## How a Fight Works
 
@@ -84,7 +87,7 @@ There is a chance to encounter **Corrupted** monsters. These are significantly m
 Use `/dojo` to fight a customizable training dummy. Perfect for testing builds, checking your DPS, and practicing without any risk or cooldown.
 
 ### Stamina & Cooldowns
-Combat stamina and the 10-minute cooldown (when out of stamina) are core. Track with `/cooldowns`. Speedster (boots or Soul Stone) is highly valued for reducing downtime. Settlement's War Camp helps generate extra stamina.
+Combat stamina and the 10-minute cooldown (when out of stamina) are core. Track with `/cooldowns`. Speedster (boots or Soul Stone) refunds stamina on normal combat wins rather than shortening the cooldown — pair it with War Camp for high fight volume.
 
 ## Player Passives & Effects
 
@@ -122,7 +125,7 @@ When running the **Codex**, some penalties and bonuses persist between waves (at
 - **Balance your stats** — Attack, Defence, Crit, and Damage Reduction all matter.
 - Use **`/mod_details`** frequently. It’s one of the most useful commands for understanding your power.
 - Companions and Partners provide strong passive bonuses — don’t neglect them.
-- Manage **stamina** and cooldowns (Speedster passive or War Camp helps). Use `/cooldowns`.
+- Manage **stamina** and cooldowns (Speedster + War Camp help replenish stamina between fights). Use `/cooldowns`.
 - Save potions for when you really need them, or use the tavern (`/rest`) to recover.
 - Test new gear and passives in the **Dojo** before taking them into serious content.
 - Jewel charges (Paradise) and other transients reset or persist based on encounter type (normal vs Ascent vs Codex).
@@ -138,6 +141,6 @@ Combat in Idleology rewards preparation, good gear choices, and understanding sy
 
 ---
 
-*Last updated: 2026-07-01* (PDR cap + Slayer notes)
+*Last updated: 2026-07-28* (Speedster reworked to on-victory stamina refund; fixed 10-min cooldown when out of stamina)
 
 **Good luck out there, adventurer.**

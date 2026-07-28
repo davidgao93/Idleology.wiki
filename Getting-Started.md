@@ -30,13 +30,15 @@ Use:
 Combat uses a **stamina system**:
 - You have up to **10 stamina**.
 - If you have stamina remaining, fights happen **immediately** (consuming 1 stamina).
-- When stamina hits 0, a **10-minute cooldown** applies (can be reduced by Speedster boot/soul stone passive, minimum 10 seconds).
-- Stamina regenerates over time; War Camp in your Settlement can also generate combat stamina.
+- When stamina hits 0, a fixed **10-minute cooldown** applies.
+- Stamina regenerates over time. Extra sources:
+  - **War Camp** in your Settlement
+  - **Speedster** (boots or Soul Stone) — chance on normal combat victory to gain +1 stamina (capped at 10)
 
 Each fight gives you XP, gold, and a chance at equipment drops (plus potential monster parts, essences, etc.).
 
 > [!TIP]
-> Combat is the fastest way to level up early on. Manage your stamina and use `/cooldowns` to track timers. The Speedster passive (boots or Soul Stone) is excellent QoL for frequent fighters.
+> Combat is the fastest way to level up early on. Manage your stamina and use `/cooldowns` to track timers. Speedster is excellent QoL for frequent fighters — it refunds stamina as you win fights rather than shortening the out-of-stamina cooldown.
 
 ## The Core Gameplay Loop
 
@@ -146,4 +148,4 @@ Here are the most important commands grouped by category:
 
 **It's all in the mind.**
 
-*Last updated: June 2026 (full accuracy sweep for stamina system, progression unlocks, and current mechanics)*
+*Last updated: 2026-07-28 (Speedster stamina refund; fixed 10-min combat cooldown)*

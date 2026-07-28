@@ -52,7 +52,7 @@ Clicking any item opens a detailed view with:
 ### Mass Discard
 From any list or gear view you can use **Mass Discard** to quickly clean out low-level junk. You specify a maximum item level — all unequipped items at or below that level are deleted.
 
-**Tip:** Your active companions automatically gain XP when you discard items.
+**Tip:** Discarding gear adds Companion XP to your shared **Companion XP pool** (not auto-fed to actives). Distribute it manually from `/companions` to the companions you want to level.
 
 ## Upgrading Gear
 

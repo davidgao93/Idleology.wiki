@@ -56,7 +56,7 @@ These use a potential/enchant system (up to certain levels) plus **Essences** fo
 
 Glove examples: Ward-Touched, Instability, Deftness, Adroit, Equilibrium, Plundering.
 
-Boot: Speedster (combat cooldown reduction — huge QoL), Skiller (gathering synergy), Treasure-Tracker, Hearty, Cleric, Thrill-Seeker.
+Boot: **Speedster** (on normal combat victory: `3% × level` chance for +1 Combat Stamina, capped at 10 — also available as a Soul Stone imprint; does not reduce the 10-min cooldown), Skiller (gathering synergy), Treasure-Tracker, Hearty, Cleric, Thrill-Seeker.
 
 Helmet: Juggernaut, Insight, Volatile, Divine, Frenzy, Leeching, Thorns, Ghosted.
 
@@ -78,7 +78,7 @@ Companions provide strong passive stat bonuses (Attack %, Defence %, Hit, Crit, 
 - **Awakening** via Bound Engram adds a second "Balanced Passive" of a different type, massively increasing value.
 - Higher level companions give stronger effects.
 - Active companions also generate passive loot over time.
-- **Companion Mastery** (✨ button in `/companions`) scales passive values (Bonded branch) and massively boosts loot (Forager's Pack / Loot Affinity branches). Kinship Points come from overflow companion XP.
+- **Companion Mastery** (✨ button in `/companions`) scales passive values (Bonded branch) and massively boosts loot (Forager's Pack / Loot Affinity branches). Kinship Points come from overflow companion XP (and converting the Companion XP pool). Surplus KP can roll companion loot once the tree is maxed.
 
 ## Slayer Emblems
 
@@ -148,4 +148,4 @@ Passives turn raw stats and gear into unique playstyles. The depth comes from mi
 
 **Build your legend through layers of power.**
 
-*Last updated: June 2026* (added Companion Mastery and Slayer Tree notes; sourced from passive data + `core/companions/mastery.py`, `core/slayer/mechanics.py`, system files, and `/mod_details`)
+*Last updated: 2026-07-28* (Speedster reworked to on-victory Combat Stamina; Companion Mastery and Slayer Tree notes retained)

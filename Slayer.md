@@ -19,9 +19,10 @@ Slayer tasks tick automatically during normal combat when you have an active tas
 
 ### Normal Tasks
 - Assigned by the Slayer Master.
-- Target a monster **species** (pulled from the monster pool in a level-appropriate bracket).
-- Quantity scales with the species' frequency in the bracket (typically 5–50).
-- On completion: XP (800 per required kill + bonuses), Slayer Points (1 per required kill), and a chance at Violent Essence / Imbued Hearts (chance scales with monster level).
+- Target a monster **species** pulled from a bracket around your **character level** (so the species matches what you're actually fighting).
+- **Task size** is banded by your **Slayer level** (not character level): smaller early, larger as Slayer progresses (base bands ~5 / ~10 / ~15 with variance; Oversized Contract and other tree nodes can push higher, cap 50).
+- On completion: base **800 XP + 1 Point per required kill**, then scaled by a **size bonus** — larger tasks are more efficient per kill (+1% rewards per kill in the task size, up to +50% at size 50). Tree bonuses (e.g. Executioner's High, Slayer's Fortune) stack on top.
+- Chance at Violent Essence / Imbued Hearts (scales with monster level).
 
 ### Boss Tasks
 Unlocked progressively by your character level:
@@ -84,7 +85,7 @@ In addition to emblems, the Slayer system features a **Mastery Tree** (accessibl
 **Branches:**
 
 - **Taskmaster** (task quality & XP):
-  - Oversized Contract: Tasks are +20% larger (more kills = more rewards/XP).
+  - Oversized Contract: Tasks are +20% larger (capped at 50). Because completion rewards scale up with task size (size bonus), bigger contracts are more reward-efficient per kill, not just longer grinds.
   - Favored Target: Much higher chance of receiving valuable boss tasks.
   - Executioner's High: 50% chance to double the XP burst on task completion.
   - Relentless: Flat +250 Slayer XP per kill while a task is active.
@@ -137,4 +138,4 @@ Slayer is a steady, combat-native progression path that rewards consistent play 
 
 **Hunt. Upgrade. Dominate.**
 
-*Last updated: 2026-07-01* (updated with Mastery Tree details; effects described in player-facing terms)
+*Last updated: 2026-07-28* (task size bands off Slayer level; completion rewards scale with task size)
